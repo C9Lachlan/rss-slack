@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "id": "b24c626a-a1a7-4b2f-b755-a287529682cb",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Core Updates, Ranking Feedback, Google-Agent & WordPress \u2013 SEO Pulse via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+      "summary": "This week\u2019s SEO Pulse covers Google\u2019s core updates and ranking feedback, Google-Agent access, WordPress\u2019s shrinking share, and Salesforce\u2019s take on SEO.\n\nThe post <a href=\"https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/\">Core Updates, Ranking Feedback, Google-Agent &#038; WordPress \u2013 SEO Pulse</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-11-28T13:00:00+00:00",
+      "fetched": "2026-11-29T01:44:57.444197+00:00"
+    },
+    {
       "id": "0b19ee27-bd58-4ae9-aaf8-6cb838b6dd36",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -208,18 +219,7 @@
       "summary": "Google\u2019s November 2026 core update finished Nov. 24, just before a holiday week that could complicate Search Console comparisons for retailers.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/\">Google Confirms November 2026 Core Update Is Complete</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-11-24T14:48:46+00:00",
       "fetched": "2026-11-25T03:51:55.966208+00:00"
-    },
-    {
-      "id": "fe451bae-cfe3-4b47-972d-8220d3a1b15b",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "What Bing\u2019s AI Actually Cites: 883,000 Citations Analyzed via @sejournal, @dodgejd",
-      "link": "https://www.searchenginejournal.com/what-bings-ai-actually-cites-883000-citations-analyzed/595708/",
-      "summary": "An analysis of 883,000 Bing AI citations shows overlooked PDFs, app pages, and support content earn citations and deserve a place in content audits.\n\nThe post <a href=\"https://www.searchenginejournal.com/what-bings-ai-actually-cites-883000-citations-analyzed/595708/\">What Bing\u2019s AI Actually Cites: 883,000 Citations Analyzed</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-11-24T13:00:08+00:00",
-      "fetched": "2026-11-25T03:51:55.966218+00:00"
     }
   ],
-  "last_updated": "2026-11-28T02:59:22.221311+00:00"
+  "last_updated": "2026-11-29T01:44:58.306985+00:00"
 }
