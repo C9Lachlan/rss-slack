@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "9c930b91-b3fe-4e43-b15d-15c31aac58db",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
+      "link": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
+      "summary": "Advertisers pay Walmart for sales, and Walmart helps choose what customers see. It has not said that changes for Meta's Muse.\n\nThe post <a href=\"https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/\">Your AI Shopping Assistant Chooses From What The Store Hands It</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-03T20:00:57+00:00",
+      "fetched": "2026-12-03T20:46:57.250092+00:00"
+    },
+    {
+      "id": "962301ff-f1f6-47dd-bd1b-9afc0f9b742b",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Why Google Keeps Choosing A Different Canonical & When To Let It \u2013 Ask An SEO via @sejournal, @HelenPollitt1",
+      "link": "https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/",
+      "summary": "Learn why Google keeps choosing a different canonical from the one you\u2019ve specified and when you should stop trying to force it\n\nThe post <a href=\"https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/\">Why Google Keeps Choosing A Different Canonical &#038; When To Let It \u2013 Ask An SEO</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-03T18:00:09+00:00",
+      "fetched": "2026-12-03T20:46:57.250113+00:00"
+    },
+    {
+      "id": "15cb3b69-1f2a-479e-a67d-8fb932985f85",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different via @sejournal, @DuaneForrester",
+      "link": "https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/",
+      "summary": "Search Console, ChatGPT\u2019s Business Hub, and Bing Webmaster Tools Ai visibility first-party count \u2013 why the three will never agree.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/\">Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-03T15:00:20+00:00",
+      "fetched": "2026-12-03T20:46:57.250129+00:00"
+    },
+    {
+      "id": "cac89aaa-17ac-49a2-9275-25a81e8deb4e",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "The Panda-Style Update Happened \u2013 Google Called It The November Core Update via @sejournal, @TaylorDanRW",
+      "link": "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
+      "summary": "Templated sections lost visibility in Google's November core update, giving site owners a place to start their review before December.\n\nThe post <a href=\"https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/\">The Panda-Style Update Happened \u2013 Google Called It The November Core Update</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-03T13:00:26+00:00",
+      "fetched": "2026-12-03T20:46:57.250146+00:00"
+    },
+    {
+      "id": "c6be4097-4566-44f7-b33a-31e72667b93c",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Updates Guidance On AI SEO With More Actionable Advice via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/",
+      "summary": "Google expands its AI SEO guidance with actionable tips for improving AI search visibility.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/\">Google Updates Guidance On AI SEO With More Actionable Advice</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-03T10:18:34+00:00",
+      "fetched": "2026-12-03T20:46:57.250158+00:00"
+    },
+    {
+      "id": "945fe9fe-901a-46ae-bd06-8fda364a51db",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/",
+      "summary": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier. \n\nThe post <a href=\"https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/\">AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-02T20:47:52+00:00",
+      "fetched": "2026-12-03T20:46:57.250169+00:00"
+    },
+    {
+      "id": "c0264863-2315-4513-a18f-d3c3070cc3fb",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "How Much Should You Spend Defending Your Brand In Google Ads? via @sejournal, @LisaRocksSEM",
+      "link": "https://www.searchenginejournal.com/how-much-should-you-spend-defending-your-brand-in-google-ads/595868/",
+      "summary": "Set your Google Ads brand budget around sales your ads actually add, using lift tests, competitive pressure, and margins to guide spending.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-much-should-you-spend-defending-your-brand-in-google-ads/595868/\">How Much Should You Spend Defending Your Brand In Google Ads?</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-02T20:00:47+00:00",
+      "fetched": "2026-12-03T20:46:57.250182+00:00"
+    },
+    {
+      "id": "3d2bee96-005c-4f63-9b6c-40f22a6971fb",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "GSC Average Position Dropped On Nov. 28 \u2013 Scrapers Are The Likely Cause via @sejournal, @marie_haynes",
+      "link": "https://www.searchenginejournal.com/gsc-average-position-dropped-on-nov-28-scrapers-are-the-likely-cause/599686/",
+      "summary": "Noticed a sudden drop in Google Search Console average ranking position starting Nov. 28, with no drop in clicks? \n\nThe post <a href=\"https://www.searchenginejournal.com/gsc-average-position-dropped-on-nov-28-scrapers-are-the-likely-cause/599686/\">GSC Average Position Dropped On Nov. 28 \u2013 Scrapers Are The Likely Cause</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-02T18:00:37+00:00",
+      "fetched": "2026-12-03T20:46:57.250201+00:00"
+    },
+    {
       "id": "a0743a7e-86ff-48f7-b3f4-6c6579c8212b",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -131,95 +219,7 @@
       "summary": "Conductor\u2019s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying.\n\nThe post <a href=\"https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/\">Conductor&#8217;s AJ Kieffer On The Cost Of Getting AI Adoption Wrong</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-01T13:00:23+00:00",
       "fetched": "2026-12-02T16:29:05.374898+00:00"
-    },
-    {
-      "id": "2a4e620a-dcdd-4125-97f4-c969500d1065",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/",
-      "summary": "Learn how AI discovery changes local SEO priorities and which visibility KPIs to track beyond rankings. Join Alchemer on December 15 at 2 PM ET.\n\nThe post <a href=\"https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/\">Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar]</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T08:45:01+00:00",
-      "fetched": "2026-12-01T09:38:06.185727+00:00"
-    },
-    {
-      "id": "43df502e-a980-44f9-aa51-cb1d066dc691",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? via @sejournal, @EraseDotCom",
-      "link": "https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582/",
-      "summary": "A client just sent you a link they want gone. Here's when to handle it yourself, when to call a lawyer, and more.\n\nThe post <a href=\"https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582/\">Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm?</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T06:00:14+00:00",
-      "fetched": "2026-12-01T09:38:06.185752+00:00"
-    },
-    {
-      "id": "8ad5b6e5-2abf-477e-8b9d-88bc6ddcd194",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s 10-Q Says CPCs Rose 4% \u2013 One Advertiser Says Costs Tripled via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
-      "summary": "Check whether higher click prices or slipping ad positions are driving up your Google Ads costs before you move your budget.\n\nThe post <a href=\"https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/\">Google&#8217;s 10-Q Says CPCs Rose 4% \u2013 One Advertiser Says Costs Tripled</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-11-30T20:00:19+00:00",
-      "fetched": "2026-12-01T09:38:06.185773+00:00"
-    },
-    {
-      "id": "a5b4e2a6-f704-4eed-95b5-7f0bb0b1bcc8",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/",
-      "summary": "An internal Google Search roadmap describes an AI-driven Discover feed that could catch people up on events even when no one has written about them.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/\">Google Wants Discover To Cover Topics No One Has Written About</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-11-30T18:57:17+00:00",
-      "fetched": "2026-12-01T09:38:06.185796+00:00"
-    },
-    {
-      "id": "c8bc6a0d-f6c6-42c6-aea6-faf7bf9ce6d7",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/",
-      "summary": "Google will turn on landing page image extraction by default for new Performance Max campaigns, even when the account-level Dynamic images setting is off.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/\">Google To Turn On PMax Image Extraction By Default Starting Dec. 4</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-11-30T17:30:50+00:00",
-      "fetched": "2026-12-01T09:38:06.185814+00:00"
-    },
-    {
-      "id": "78cac184-ca9d-48d9-be1d-f906c5b76ea2",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google AI Impressions Moved With No Clear Traffic Change In 10 Tests via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/",
-      "summary": "SearchPilot found that Google AI impressions moved in 10 page tests where organic traffic showed no clear change.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/\">Google AI Impressions Moved With No Clear Traffic Change In 10 Tests</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-11-30T16:48:02+00:00",
-      "fetched": "2026-12-01T09:38:06.185832+00:00"
-    },
-    {
-      "id": "695c3290-872d-4f9e-81ba-d67951ccbd85",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "AI Content Needs A Context Layer \u2013 7 Assets Competitors Can\u2019t Copy",
-      "link": "https://www.searchenginejournal.com/how-to-build-the-context-layer-that-makes-ai-content-non-commodity/595011/",
-      "summary": "Build an AI content workflow that turns expert insights, client results, and brand positions into articles competitors can't replicate.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-to-build-the-context-layer-that-makes-ai-content-non-commodity/595011/\">AI Content Needs A Context Layer \u2013 7 Assets Competitors Can&#8217;t Copy</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-11-30T15:00:51+00:00",
-      "fetched": "2026-12-01T09:38:06.185855+00:00"
-    },
-    {
-      "id": "476933eb-f8fc-4159-9807-497f58418c3d",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "AI Shopping Agents Are Starting To Buy \u2013 7 Website Fixes For 2027",
-      "link": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
-      "summary": "AI shopping agents research, compare and shortlist products, and are starting to buy. Seven steps prepare your website for agent traffic and purchases in 2027.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/\">AI Shopping Agents Are Starting To Buy \u2013 7 Website Fixes For 2027</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-11-30T13:00:48+00:00",
-      "fetched": "2026-12-01T09:38:06.185879+00:00"
     }
   ],
-  "last_updated": "2026-12-02T16:29:06.239564+00:00"
+  "last_updated": "2026-12-03T20:46:58.038907+00:00"
 }
