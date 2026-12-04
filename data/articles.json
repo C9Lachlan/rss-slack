@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "id": "f4ef52e9-8ab1-46af-868b-20a9192a0caf",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google\u2019s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
+      "summary": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/\">Google&#8217;s UK AI Click Tag Travels With Shared Links</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-04T02:57:41+00:00",
+      "fetched": "2026-12-04T10:28:06.576617+00:00"
+    },
+    {
+      "id": "f884bbeb-3e33-47fd-8b12-3bdbcfc6a862",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google\u2019s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
+      "summary": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks.\n\nThe post <a href=\"https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/\">Google&#8217;s Core Update Saw Blog Traffic Fall As Store Pages Gained</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-04T02:24:36+00:00",
+      "fetched": "2026-12-04T10:28:06.576648+00:00"
+    },
+    {
       "id": "9c930b91-b3fe-4e43-b15d-15c31aac58db",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -197,29 +219,7 @@
       "summary": "Preferred Sources and Discover follows are becoming Favorites, one feature that will apply across Top Stories, AI features and Discover. Search profiles expand.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/\">Google Merges Preferred Sources &#038; Discover Follows Into Favorites</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-01T13:45:25+00:00",
       "fetched": "2026-12-02T16:29:05.374868+00:00"
-    },
-    {
-      "id": "dd704729-420b-4287-94bc-b77677fa4172",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
-      "summary": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/\">Google Breaks Out AI Overview &amp; AI Mode Clicks In Search Console</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T13:30:18+00:00",
-      "fetched": "2026-12-02T16:29:05.374882+00:00"
-    },
-    {
-      "id": "a42758ef-ae2f-4b6b-80b7-e33523984dd7",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Conductor\u2019s AJ Kieffer On The Cost Of Getting AI Adoption Wrong via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/",
-      "summary": "Conductor\u2019s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying.\n\nThe post <a href=\"https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/\">Conductor&#8217;s AJ Kieffer On The Cost Of Getting AI Adoption Wrong</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T13:00:23+00:00",
-      "fetched": "2026-12-02T16:29:05.374898+00:00"
     }
   ],
-  "last_updated": "2026-12-03T20:46:58.038907+00:00"
+  "last_updated": "2026-12-04T10:28:07.465900+00:00"
 }
