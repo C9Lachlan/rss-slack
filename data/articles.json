@@ -1,6 +1,72 @@
 {
   "articles": [
     {
+      "id": "239140e0-a8d8-471c-950c-58ac99a29c39",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Query Intent Was Never Funnel Stage \u2013 AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+      "link": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+      "summary": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage.\n\nThe post <a href=\"https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/\">Query Intent Was Never Funnel Stage \u2013 AI Search Makes It Hard To Ignore</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-04T20:00:06+00:00",
+      "fetched": "2026-12-05T02:42:52.568881+00:00"
+    },
+    {
+      "id": "9579d7f9-1c99-4fc2-bb3f-b0411c8a6094",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google\u2019s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+      "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+      "summary": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out.\n\nThe post <a href=\"https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/\">Google&#8217;s Generative AI Click Reports In GSC: What You Can Do With This Information</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-04T18:00:00+00:00",
+      "fetched": "2026-12-05T02:42:52.568900+00:00"
+    },
+    {
+      "id": "5bbd1e25-3c5f-49a7-92f6-29182b6b3d04",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+      "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/\">Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-04T17:08:08+00:00",
+      "fetched": "2026-12-05T02:42:52.568912+00:00"
+    },
+    {
+      "id": "0e1662bd-3a8c-4db8-a7b1-fa4ad38cfee8",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Brings Search\u2019s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
+      "summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/\">Google Brings Search&#8217;s AI Slop Signals To Discover</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-04T15:20:38+00:00",
+      "fetched": "2026-12-05T02:42:52.568926+00:00"
+    },
+    {
+      "id": "d3d502ea-77e7-4507-8ded-7adcd8da4d95",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows \u2013 Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+      "link": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
+      "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say.\n\nThe post <a href=\"https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/\">Shoppers Let AI Shop But Want The Final Say, Data Shows \u2013 Where PPC Wins The Review Step</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-04T15:00:45+00:00",
+      "fetched": "2026-12-05T02:42:52.568939+00:00"
+    },
+    {
+      "id": "4d1db65a-96b6-474c-906d-77deac0e859a",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
+      "summary": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/\">Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-04T13:00:00+00:00",
+      "fetched": "2026-12-05T02:42:52.568949+00:00"
+    },
+    {
       "id": "f4ef52e9-8ab1-46af-868b-20a9192a0caf",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -153,73 +219,7 @@
       "summary": "Find where leads stall before increasing your marketing budget, then fix the obstacle that keeps better channel performance from becoming revenue.\n\nThe post <a href=\"https://www.searchenginejournal.com/find-the-constraint-before-you-spend-more-on-marketing/597446/\">Find The Constraint Before You Spend More On Marketing</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-02T13:00:40+00:00",
       "fetched": "2026-12-02T16:29:05.374755+00:00"
-    },
-    {
-      "id": "301e3b7b-71de-4207-a3ed-0fd79769d7df",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s AI Distillation Reports Add New Context To SERP Poisoning via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
-      "summary": "Google's new disclosures about its fight against AI distillation attacks offer context for the emergence of SERP poisoning.\n\nThe post <a href=\"https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/\">Google&#8217;s AI Distillation Reports Add New Context To SERP Poisoning</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-02T11:52:57+00:00",
-      "fetched": "2026-12-02T16:29:05.374773+00:00"
-    },
-    {
-      "id": "21193800-ef3f-4fee-ab92-496bcd250a27",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
-      "summary": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/\">Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T21:12:15+00:00",
-      "fetched": "2026-12-02T16:29:05.374789+00:00"
-    },
-    {
-      "id": "1ddc4219-24e4-45d9-b6d7-3bb138581885",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev",
-      "link": "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
-      "summary": "Control AI visibility and server strain with a log-validated index of bots, complete with user-agent strings, official IP ranges, crawl rates, and allowlist/block best practices.\n\nThe post <a href=\"https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/\">Complete Crawler List For AI User-Agents (Nov 2026)</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T20:00:22+00:00",
-      "fetched": "2026-12-02T16:29:05.374805+00:00"
-    },
-    {
-      "id": "fa23bfb8-9e1b-4e3a-8d27-2d761812f3c4",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Digital PR Is Not Link Building \u2013 6 Habits To Drop",
-      "link": "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
-      "summary": "Earn stronger digital PR coverage by replacing link-building habits with relevant pitches, timely stories, and goals that go beyond backlink counts.\n\nThe post <a href=\"https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/\">Digital PR Is Not Link Building \u2013 6 Habits To Drop</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T18:00:32+00:00",
-      "fetched": "2026-12-02T16:29:05.374830+00:00"
-    },
-    {
-      "id": "bb7f08ea-733e-4ffd-9e08-9d64cc02fdfb",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Be Careful What You Prompt For: The Risks Of AI-Driven SEO via @sejournal, @cshel",
-      "link": "https://www.searchenginejournal.com/be-careful-what-you-prompt-for-the-risks-of-ai-driven-seo/597885/",
-      "summary": "AI agents can optimize your website, but without clear business objectives, they may perfectly \"optimize\" while delivering results that do nothing for your business.\n\nThe post <a href=\"https://www.searchenginejournal.com/be-careful-what-you-prompt-for-the-risks-of-ai-driven-seo/597885/\">Be Careful What You Prompt For: The Risks Of AI-Driven SEO</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T15:00:58+00:00",
-      "fetched": "2026-12-02T16:29:05.374847+00:00"
-    },
-    {
-      "id": "d3a77bbe-66e9-4a4d-b6e8-cf96a76c7fcc",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
-      "summary": "Preferred Sources and Discover follows are becoming Favorites, one feature that will apply across Top Stories, AI features and Discover. Search profiles expand.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/\">Google Merges Preferred Sources &#038; Discover Follows Into Favorites</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-01T13:45:25+00:00",
-      "fetched": "2026-12-02T16:29:05.374868+00:00"
     }
   ],
-  "last_updated": "2026-12-04T10:28:07.465900+00:00"
+  "last_updated": "2026-12-05T02:42:59.329612+00:00"
 }
