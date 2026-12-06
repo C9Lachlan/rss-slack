@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "id": "761aca17-ea89-4704-8439-5541ca4d3e41",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Reveals AI Click Data & How It Picks Sources \u2013 SEO Pulse via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+      "summary": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week.\n\nThe post <a href=\"https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/\">Google Reveals AI Click Data &#038; How It Picks Sources \u2013 SEO Pulse</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-05T13:00:00+00:00",
+      "fetched": "2026-12-06T01:57:41.162981+00:00"
+    },
+    {
       "id": "239140e0-a8d8-471c-950c-58ac99a29c39",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -208,18 +219,7 @@
       "summary": "For SEO pros asking AI which technical issues to fix first, JetOctopus MCP adds Google Analytics 4 to its crawl, log, and Search Console data.\n\nThe post <a href=\"https://www.searchenginejournal.com/jetoctopus-mcp-gives-ai-what-no-prompt-can-your-real-seo-data-spn/599325/\">JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-02T13:30:28+00:00",
       "fetched": "2026-12-02T16:29:05.374732+00:00"
-    },
-    {
-      "id": "0b4e1b32-b1d5-4877-8afb-01918fba58db",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Find The Constraint Before You Spend More On Marketing",
-      "link": "https://www.searchenginejournal.com/find-the-constraint-before-you-spend-more-on-marketing/597446/",
-      "summary": "Find where leads stall before increasing your marketing budget, then fix the obstacle that keeps better channel performance from becoming revenue.\n\nThe post <a href=\"https://www.searchenginejournal.com/find-the-constraint-before-you-spend-more-on-marketing/597446/\">Find The Constraint Before You Spend More On Marketing</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-02T13:00:40+00:00",
-      "fetched": "2026-12-02T16:29:05.374755+00:00"
     }
   ],
-  "last_updated": "2026-12-05T02:42:59.329612+00:00"
+  "last_updated": "2026-12-06T01:57:42.055627+00:00"
 }
