@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "id": "06913e3b-d966-4944-891c-8fc5afadc6fa",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+      "summary": "Google\u2019s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding.\n\nThe post <a href=\"https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/\">Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-06T21:33:11+00:00",
+      "fetched": "2026-12-07T02:09:11.819650+00:00"
+    },
+    {
       "id": "761aca17-ea89-4704-8439-5541ca4d3e41",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -208,18 +219,7 @@
       "summary": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push.\n\nThe post <a href=\"https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/\">Ease Off PPC Budgets After Cyber Monday \u2013 Then Hit The Gas Twice Before Christmas</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-02T15:00:34+00:00",
       "fetched": "2026-12-02T16:29:05.374712+00:00"
-    },
-    {
-      "id": "2b74ec5f-f071-4bb3-8c42-42761d8db72c",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data via @sejournal, @JetOctopus",
-      "link": "https://www.searchenginejournal.com/jetoctopus-mcp-gives-ai-what-no-prompt-can-your-real-seo-data-spn/599325/",
-      "summary": "For SEO pros asking AI which technical issues to fix first, JetOctopus MCP adds Google Analytics 4 to its crawl, log, and Search Console data.\n\nThe post <a href=\"https://www.searchenginejournal.com/jetoctopus-mcp-gives-ai-what-no-prompt-can-your-real-seo-data-spn/599325/\">JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-02T13:30:28+00:00",
-      "fetched": "2026-12-02T16:29:05.374732+00:00"
     }
   ],
-  "last_updated": "2026-12-06T01:57:42.055627+00:00"
+  "last_updated": "2026-12-07T02:09:12.888973+00:00"
 }
