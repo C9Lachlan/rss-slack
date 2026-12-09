@@ -1,6 +1,83 @@
 {
   "articles": [
     {
+      "id": "83889cb2-44c7-42c7-86b5-2da84d8ac90f",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+      "summary": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/\">Google Tests Ads For Early Research Questions In Search</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-08T23:05:08+00:00",
+      "fetched": "2026-12-09T05:12:06.442457+00:00"
+    },
+    {
+      "id": "14d066fd-c96a-4265-a062-7208bc353e95",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "How Did My 2026 SEO (AEO/GEO) Predictions Age? via @sejournal, @chrisgreenseo",
+      "link": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
+      "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/\">How Did My 2026 SEO (AEO/GEO) Predictions Age?</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-08T20:00:27+00:00",
+      "fetched": "2026-12-09T05:12:06.442477+00:00"
+    },
+    {
+      "id": "cdc4230c-63b8-4643-85d2-69ab32251b26",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
+      "link": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
+      "summary": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding.\n\nThe post <a href=\"https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/\">The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-08T18:00:40+00:00",
+      "fetched": "2026-12-09T05:12:06.442491+00:00"
+    },
+    {
+      "id": "f6a3bb09-e2de-4642-8030-54ff46c8f072",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Ads Is Getting Nano Banana 3, Google\u2019s New Image Model via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
+      "summary": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/\">Google Ads Is Getting Nano Banana 3, Google&#8217;s New Image Model</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-08T17:00:22+00:00",
+      "fetched": "2026-12-09T05:12:06.442507+00:00"
+    },
+    {
+      "id": "6aa51d63-8058-4c79-9fb7-88a932640efd",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn\u2019t Guarantee Visibility via @sejournal, @krystal_taing",
+      "link": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
+      "summary": "Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them.\n\nThe post <a href=\"https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/\">ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn&#8217;t Guarantee Visibility</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-08T15:00:46+00:00",
+      "fetched": "2026-12-09T05:12:06.442520+00:00"
+    },
+    {
+      "id": "33e7af02-5bd5-4256-a5e7-5d94a1fd37f4",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "What Still Works For Brand Discovery As AI Changes Search \u2013 Tim Soulo On Being \u2018Discoverable\u2019 via @sejournal, @lorenbaker",
+      "link": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
+      "summary": "Ahrefs CMO Tim Soulo on how search, attention, and word of mouth still drive brand discovery as AI changes how customers look for answers.\n\nThe post <a href=\"https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/\">What Still Works For Brand Discovery As AI Changes Search \u2013 Tim Soulo On Being &#8216;Discoverable&#8217;</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-08T13:00:32+00:00",
+      "fetched": "2026-12-09T05:12:06.442533+00:00"
+    },
+    {
+      "id": "20f4d8b6-a988-48f2-9dc3-7006e2b8793d",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Announces December 2026 Spam Update via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
+      "summary": "Google's December spam update comes with guidance on why some ranking losses cannot be reversed.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/\">Google Announces December 2026 Spam Update</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-08T11:28:11+00:00",
+      "fetched": "2026-12-09T05:12:06.442545+00:00"
+    },
+    {
       "id": "df62da0e-c858-44ed-828f-03efba43b6a1",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -142,84 +219,7 @@
       "summary": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage.\n\nThe post <a href=\"https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/\">Query Intent Was Never Funnel Stage \u2013 AI Search Makes It Hard To Ignore</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-04T20:00:06+00:00",
       "fetched": "2026-12-05T02:42:52.568881+00:00"
-    },
-    {
-      "id": "9579d7f9-1c99-4fc2-bb3f-b0411c8a6094",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
-      "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
-      "summary": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out.\n\nThe post <a href=\"https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/\">Google&#8217;s Generative AI Click Reports In GSC: What You Can Do With This Information</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-04T18:00:00+00:00",
-      "fetched": "2026-12-05T02:42:52.568900+00:00"
-    },
-    {
-      "id": "5bbd1e25-3c5f-49a7-92f6-29182b6b3d04",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
-      "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/\">Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-04T17:08:08+00:00",
-      "fetched": "2026-12-05T02:42:52.568912+00:00"
-    },
-    {
-      "id": "0e1662bd-3a8c-4db8-a7b1-fa4ad38cfee8",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Brings Search\u2019s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
-      "summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/\">Google Brings Search&#8217;s AI Slop Signals To Discover</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-04T15:20:38+00:00",
-      "fetched": "2026-12-05T02:42:52.568926+00:00"
-    },
-    {
-      "id": "d3d502ea-77e7-4507-8ded-7adcd8da4d95",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows \u2013 Where PPC Wins The Review Step via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
-      "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say.\n\nThe post <a href=\"https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/\">Shoppers Let AI Shop But Want The Final Say, Data Shows \u2013 Where PPC Wins The Review Step</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-04T15:00:45+00:00",
-      "fetched": "2026-12-05T02:42:52.568939+00:00"
-    },
-    {
-      "id": "4d1db65a-96b6-474c-906d-77deac0e859a",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
-      "summary": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/\">Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-04T13:00:00+00:00",
-      "fetched": "2026-12-05T02:42:52.568949+00:00"
-    },
-    {
-      "id": "f4ef52e9-8ab1-46af-868b-20a9192a0caf",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
-      "summary": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/\">Google&#8217;s UK AI Click Tag Travels With Shared Links</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-04T02:57:41+00:00",
-      "fetched": "2026-12-04T10:28:06.576617+00:00"
-    },
-    {
-      "id": "f884bbeb-3e33-47fd-8b12-3bdbcfc6a862",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
-      "summary": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks.\n\nThe post <a href=\"https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/\">Google&#8217;s Core Update Saw Blog Traffic Fall As Store Pages Gained</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-04T02:24:36+00:00",
-      "fetched": "2026-12-04T10:28:06.576648+00:00"
     }
   ],
-  "last_updated": "2026-12-08T06:56:00.004300+00:00"
+  "last_updated": "2026-12-09T05:12:07.406312+00:00"
 }
