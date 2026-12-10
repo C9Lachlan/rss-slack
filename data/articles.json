@@ -1,6 +1,72 @@
 {
   "articles": [
     {
+      "id": "119a0ab0-26a6-4503-ac83-7c9e93eced1f",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "November Core Update Hit Scaled And Commodity Content \u2013 Patterns From 30+ Sites via @sejournal, @marie_haynes",
+      "link": "https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/",
+      "summary": "Could a competitor swap their logo onto your page without anyone noticing? After the November core update, that's the content losing traffic.\n\nThe post <a href=\"https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/\">November Core Update Hit Scaled And Commodity Content \u2013 Patterns From 30+ Sites</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-09T20:00:30+00:00",
+      "fetched": "2026-12-10T09:05:36.621460+00:00"
+    },
+    {
+      "id": "593a9e0d-09f8-41cb-8b1b-10a0765588c4",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Why Does AI Recommend Different Brands In Different Languages?",
+      "link": "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/",
+      "summary": "Follow-up tests in five languages show Claude weighs criteria like price differently depending on the language, which changes the brands it recommends and how confidently.\n\nThe post <a href=\"https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/\">Why Does AI Recommend Different Brands In Different Languages?</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-09T18:00:56+00:00",
+      "fetched": "2026-12-10T09:05:36.621480+00:00"
+    },
+    {
+      "id": "5484e484-838f-4bec-9ae4-e32688066245",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt",
+      "link": "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
+      "summary": "Decide which bots to block, limit, or welcome so you can control crawl costs and keep your content visible in AI answers.\n\nThe post <a href=\"https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/\">The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-09T15:00:40+00:00",
+      "fetched": "2026-12-10T09:05:36.621492+00:00"
+    },
+    {
+      "id": "242f9d2f-52ac-4280-b7a5-5f9948ce2173",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "30 AI Prompt Ideas & Examples For PPC (Updated November 2026) via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/",
+      "summary": "Explore 30 PPC prompts, including practical checks for recent bidding changes, AI Max traffic, generated ads, landing pages, and lead quality.\n\nThe post <a href=\"https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/\">30 AI Prompt Ideas &#038; Examples For PPC (Updated November 2026)</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-09T13:00:28+00:00",
+      "fetched": "2026-12-10T09:05:36.621510+00:00"
+    },
+    {
+      "id": "83eaef3a-cac8-4a08-83b2-8b2d962f0a22",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-search-inject/600766/",
+      "summary": "Google's SearchInject research identifies a way to detect and exclude content intended to manipulate AI Search.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-search-inject/600766/\">Google Published New Research On Blocking GEO AI SEO Spam</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-09T12:33:15+00:00",
+      "fetched": "2026-12-10T09:05:36.621522+00:00"
+    },
+    {
+      "id": "dbce32dd-b9a0-4d4e-992e-8e6fc74889c2",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
+      "link": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+      "summary": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped.\n\nThe post <a href=\"https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/\">AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-09T06:00:43+00:00",
+      "fetched": "2026-12-10T09:05:36.621532+00:00"
+    },
+    {
       "id": "83889cb2-44c7-42c7-86b5-2da84d8ac90f",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -153,73 +219,7 @@
       "summary": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources.\n\nThe post <a href=\"https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/\">GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-07T11:00:27+00:00",
       "fetched": "2026-12-08T06:55:59.160608+00:00"
-    },
-    {
-      "id": "bfe4d84e-cb89-46ef-95fc-6335961e318e",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
-      "summary": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more.\n\nThe post <a href=\"https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/\">Adding Stats &#038; Quotes Barely Moved AI Citations, Study Finds</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T09:30:03+00:00",
-      "fetched": "2026-12-08T06:55:59.160633+00:00"
-    },
-    {
-      "id": "c20122af-c8fc-4b75-a1b5-65ca920668c4",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Is Gradually Sunsetting Classic Explore In Google Trends via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/",
-      "summary": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/\">Google Is Gradually Sunsetting Classic Explore In Google Trends</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T08:00:00+00:00",
-      "fetched": "2026-12-08T06:55:59.160655+00:00"
-    },
-    {
-      "id": "0ee964c7-7b77-4d3d-ae27-51838ba6d616",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
-      "summary": "AI CTR trailed regular results site-wide but beat them on the same pages for every page type but homepages.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/\">Your Site-Wide AI CTR May Understate How Content Pages Do</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T06:30:48+00:00",
-      "fetched": "2026-12-08T06:55:59.160672+00:00"
-    },
-    {
-      "id": "06913e3b-d966-4944-891c-8fc5afadc6fa",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
-      "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
-      "summary": "Google\u2019s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding.\n\nThe post <a href=\"https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/\">Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-06T21:33:11+00:00",
-      "fetched": "2026-12-07T02:09:11.819650+00:00"
-    },
-    {
-      "id": "761aca17-ea89-4704-8439-5541ca4d3e41",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Reveals AI Click Data & How It Picks Sources \u2013 SEO Pulse via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
-      "summary": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week.\n\nThe post <a href=\"https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/\">Google Reveals AI Click Data &#038; How It Picks Sources \u2013 SEO Pulse</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-05T13:00:00+00:00",
-      "fetched": "2026-12-06T01:57:41.162981+00:00"
-    },
-    {
-      "id": "239140e0-a8d8-471c-950c-58ac99a29c39",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Query Intent Was Never Funnel Stage \u2013 AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
-      "link": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
-      "summary": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage.\n\nThe post <a href=\"https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/\">Query Intent Was Never Funnel Stage \u2013 AI Search Makes It Hard To Ignore</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-04T20:00:06+00:00",
-      "fetched": "2026-12-05T02:42:52.568881+00:00"
     }
   ],
-  "last_updated": "2026-12-09T05:12:07.406312+00:00"
+  "last_updated": "2026-12-10T09:05:37.480287+00:00"
 }
