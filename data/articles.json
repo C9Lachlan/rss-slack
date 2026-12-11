@@ -1,6 +1,138 @@
 {
   "articles": [
     {
+      "id": "85c030ca-0103-4ffc-ae1c-6367e39a2acb",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+      "summary": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/\">Google Puts AI Overview &#038; AI Mode Clicks In GA4 &#038; Search Console API</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-11T08:00:31+00:00",
+      "fetched": "2026-12-11T10:41:53.484663+00:00"
+    },
+    {
+      "id": "4101d68f-3425-491b-b66a-3e890acccf5c",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
+      "summary": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base.\n\nThe post <a href=\"https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/\">SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-11T06:30:40+00:00",
+      "fetched": "2026-12-11T10:41:53.484683+00:00"
+    },
+    {
+      "id": "33d67a91-9d3f-4180-8392-1c5948d759ee",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google\u2019s Rater Guidelines Add Guidance On Old Pages & Fake Dates via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
+      "summary": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings.\n\nThe post <a href=\"https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/\">Google&#8217;s Rater Guidelines Add Guidance On Old Pages &#038; Fake Dates</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-11T05:05:47+00:00",
+      "fetched": "2026-12-11T10:41:53.484701+00:00"
+    },
+    {
+      "id": "902c84a0-1f28-4432-81ab-2888662d41df",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
+      "link": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
+      "summary": "The right robots.txt rules keep your pages crawlable by Googlebot and let you block AI training bots while staying visible in AI search.\n\nThe post <a href=\"https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/\">11 Common Robots.txt Issues And How To Fix Them</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T20:00:09+00:00",
+      "fetched": "2026-12-11T10:41:53.484717+00:00"
+    },
+    {
+      "id": "f506da8a-66bc-4b52-b3f0-0a8643005a87",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/",
+      "summary": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/\">Gemini In Chrome Skills Add Reference Files And Automatic Use</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T18:00:19+00:00",
+      "fetched": "2026-12-11T10:41:53.484729+00:00"
+    },
+    {
+      "id": "35ea3e42-3dc4-4684-805f-972add225941",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "How Do You Make Value-Based Bidding Work For Lead Gen? via @sejournal, @navahf",
+      "link": "https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/",
+      "summary": "Lead gen advertisers can use value-based bidding to prioritize qualified leads even when they have no immediate sales revenue to report.\n\nThe post <a href=\"https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/\">How Do You Make Value-Based Bidding Work For Lead Gen?</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T17:00:42+00:00",
+      "fetched": "2026-12-11T10:41:53.484741+00:00"
+    },
+    {
+      "id": "d2f9ce57-3899-471d-b1f6-e902fb270657",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "The Top GEO Tactics From 2024 Stopped Working \u2013 Keyword Stuffing Now Beats Them via @sejournal, @DuaneForrester",
+      "link": "https://www.searchenginejournal.com/the-top-geo-tactics-from-2024-stopped-working-keyword-stuffing-now-beats-them/600423/",
+      "summary": "Any citation lift you were promised was measured on someone else's model. New research shows style tactics fade between model generations while mechanical fixes hold.\n\nThe post <a href=\"https://www.searchenginejournal.com/the-top-geo-tactics-from-2024-stopped-working-keyword-stuffing-now-beats-them/600423/\">The Top GEO Tactics From 2024 Stopped Working \u2013 Keyword Stuffing Now Beats Them</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T16:00:20+00:00",
+      "fetched": "2026-12-11T10:41:53.484755+00:00"
+    },
+    {
+      "id": "b99d122a-ef13-4864-8483-2e10c2dbdde9",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Cloudflare Will Extend Page Data Sharing For AI To Every Site via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
+      "summary": "Cloudflare will share customers' page data with participating search and AI services by default. Here's what's shared, what isn't and how to turn it off.\n\nThe post <a href=\"https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/\">Cloudflare Will Extend Page Data Sharing For AI To Every Site</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T16:00:01+00:00",
+      "fetched": "2026-12-11T10:41:53.484774+00:00"
+    },
+    {
+      "id": "dc1a9502-1e83-404e-8088-c1f903d70564",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "News Searchers Want More Of The Story And A Fact Check: Pew via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/70-of-u-s-adults-get-news-from-search-at-least-sometimes-pew/601026/",
+      "summary": "Many Americans say they use search to follow up on news stories, and that links bring them news more often than AI summaries.\n\nThe post <a href=\"https://www.searchenginejournal.com/70-of-u-s-adults-get-news-from-search-at-least-sometimes-pew/601026/\">News Searchers Want More Of The Story And A Fact Check: Pew</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T14:55:00+00:00",
+      "fetched": "2026-12-11T10:41:53.484786+00:00"
+    },
+    {
+      "id": "2ce0b13f-3265-490d-8558-f8adee6b639a",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "12 Best WordPress Speed Optimization Plugins Tested via @sejournal, @vahandev",
+      "link": "https://www.searchenginejournal.com/12-best-wordpress-speed-optimization-plugins/600156/",
+      "summary": "We tested 12 WordPress plugins on a product catalog to see how they handle caching, images, database queries, scripts, and fonts, and where each fits.\n\nThe post <a href=\"https://www.searchenginejournal.com/12-best-wordpress-speed-optimization-plugins/600156/\">12 Best WordPress Speed Optimization Plugins Tested</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T14:30:50+00:00",
+      "fetched": "2026-12-11T10:41:53.484798+00:00"
+    },
+    {
+      "id": "8680d044-4e1c-4df5-9e07-b720a5554cc2",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Multilingual SEO: 3 Steps to Improve International AI Search Visibility",
+      "link": "https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/",
+      "summary": "In Weglot\u2019s study, sites covering a topic in both English and Spanish were cited nearly twice as often. Here\u2019s how to spot gaps.\n\nThe post <a href=\"https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/\">Multilingual SEO: 3 Steps to Improve International AI Search Visibility</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T13:41:41+00:00",
+      "fetched": "2026-12-11T10:41:53.484810+00:00"
+    },
+    {
+      "id": "67656ef0-a47c-4742-9902-8abd9584c4bf",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Year In Search 2026 \u2013 World Cup Tops U.S. Trending Searches via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
+      "summary": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-year-in-search-2026/600929/\">Google Year In Search 2026 \u2013 World Cup Tops U.S. Trending Searches</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-10T13:00:02+00:00",
+      "fetched": "2026-12-11T10:41:53.484824+00:00"
+    },
+    {
       "id": "119a0ab0-26a6-4503-ac83-7c9e93eced1f",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -87,139 +219,7 @@
       "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/\">How Did My 2026 SEO (AEO/GEO) Predictions Age?</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-08T20:00:27+00:00",
       "fetched": "2026-12-09T05:12:06.442477+00:00"
-    },
-    {
-      "id": "cdc4230c-63b8-4643-85d2-69ab32251b26",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
-      "link": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
-      "summary": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding.\n\nThe post <a href=\"https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/\">The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-08T18:00:40+00:00",
-      "fetched": "2026-12-09T05:12:06.442491+00:00"
-    },
-    {
-      "id": "f6a3bb09-e2de-4642-8030-54ff46c8f072",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Ads Is Getting Nano Banana 3, Google\u2019s New Image Model via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
-      "summary": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/\">Google Ads Is Getting Nano Banana 3, Google&#8217;s New Image Model</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-08T17:00:22+00:00",
-      "fetched": "2026-12-09T05:12:06.442507+00:00"
-    },
-    {
-      "id": "6aa51d63-8058-4c79-9fb7-88a932640efd",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn\u2019t Guarantee Visibility via @sejournal, @krystal_taing",
-      "link": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
-      "summary": "Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them.\n\nThe post <a href=\"https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/\">ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn&#8217;t Guarantee Visibility</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-08T15:00:46+00:00",
-      "fetched": "2026-12-09T05:12:06.442520+00:00"
-    },
-    {
-      "id": "33e7af02-5bd5-4256-a5e7-5d94a1fd37f4",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "What Still Works For Brand Discovery As AI Changes Search \u2013 Tim Soulo On Being \u2018Discoverable\u2019 via @sejournal, @lorenbaker",
-      "link": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
-      "summary": "Ahrefs CMO Tim Soulo on how search, attention, and word of mouth still drive brand discovery as AI changes how customers look for answers.\n\nThe post <a href=\"https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/\">What Still Works For Brand Discovery As AI Changes Search \u2013 Tim Soulo On Being &#8216;Discoverable&#8217;</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-08T13:00:32+00:00",
-      "fetched": "2026-12-09T05:12:06.442533+00:00"
-    },
-    {
-      "id": "20f4d8b6-a988-48f2-9dc3-7006e2b8793d",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Announces December 2026 Spam Update via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
-      "summary": "Google's December spam update comes with guidance on why some ranking losses cannot be reversed.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/\">Google Announces December 2026 Spam Update</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-08T11:28:11+00:00",
-      "fetched": "2026-12-09T05:12:06.442545+00:00"
-    },
-    {
-      "id": "df62da0e-c858-44ed-828f-03efba43b6a1",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson",
-      "link": "https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/",
-      "summary": "Google will pause Shopping ads in Italy on December 16. See which placements are affected and what retailers can still run before Christmas.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/\">Google Ads To Pause Shopping Ads In Italy On December 16</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T20:58:04+00:00",
-      "fetched": "2026-12-08T06:55:59.160487+00:00"
-    },
-    {
-      "id": "20d4d309-99e2-48ac-800a-b6ab03ce3703",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Forget Google Zero, The Real Threat Is Discover Zero",
-      "link": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
-      "summary": "Discover traffic is diminishing in mature markets, and AI will take most of what's left. Treat it as bonus traffic and build reader loyalty instead.\n\nThe post <a href=\"https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/\">Forget Google Zero, The Real Threat Is Discover Zero</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T20:00:30+00:00",
-      "fetched": "2026-12-08T06:55:59.160512+00:00"
-    },
-    {
-      "id": "e1905c3c-9d70-4c28-9ccc-d51176e84fae",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "More Than Half Of Shoppers Used AI On Black Friday \u2013 But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic",
-      "link": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
-      "summary": "About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller.\n\nThe post <a href=\"https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/\">More Than Half Of Shoppers Used AI On Black Friday \u2013 But AI Agents Only Placed 1 Order In 6,150</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T18:00:44+00:00",
-      "fetched": "2026-12-08T06:55:59.160535+00:00"
-    },
-    {
-      "id": "06bb5391-eeb1-4039-a034-a6ecbc7c792a",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Before You Finalize Your 2027 Search Plan, Join Us [Free Event]",
-      "link": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
-      "summary": "Join SEJ's Newsroom, December 9, to decide what to keep in your AI search plan, what to fund in 2027, and how to measure results.\n\nThe post <a href=\"https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/\">Before You Finalize Your 2027 Search Plan, Join Us [Free Event]</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T15:41:51+00:00",
-      "fetched": "2026-12-08T06:55:59.160557+00:00"
-    },
-    {
-      "id": "6b5403f5-aaed-4670-af9b-1844f13ec3cd",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "39% Of Advertisers Are Losing Search Query Data \u2013 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
-      "summary": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data.\n\nThe post <a href=\"https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/\">39% Of Advertisers Are Losing Search Query Data \u2013 45% Are Gaining It, IAB Finds</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T15:00:33+00:00",
-      "fetched": "2026-12-08T06:55:59.160576+00:00"
-    },
-    {
-      "id": "0ae082ff-b53e-4a19-a75e-6a3d7707cb68",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "The Week After Christmas Splits Retailers \u2013 2 Years Of Data From 4 Brands",
-      "link": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
-      "summary": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets.\n\nThe post <a href=\"https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/\">The Week After Christmas Splits Retailers \u2013 2 Years Of Data From 4 Brands</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T13:00:26+00:00",
-      "fetched": "2026-12-08T06:55:59.160593+00:00"
-    },
-    {
-      "id": "ae025128-a2aa-43b0-99c5-d8ac807b8231",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
-      "summary": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources.\n\nThe post <a href=\"https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/\">GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-07T11:00:27+00:00",
-      "fetched": "2026-12-08T06:55:59.160608+00:00"
     }
   ],
-  "last_updated": "2026-12-10T09:05:37.480287+00:00"
+  "last_updated": "2026-12-11T10:41:54.080023+00:00"
 }
