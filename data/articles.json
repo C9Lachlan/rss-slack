@@ -1,6 +1,61 @@
 {
   "articles": [
     {
+      "id": "be3d2e6b-54a3-4ea6-9b58-a40f65d90534",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
+      "summary": "Google expands Universal Commerce Protocol (UCP) checkout to YouTube Ads. Learn about campaign eligibility, ecommerce integrations, and conversion tracking implications for advertisers.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/\">Google Expands UCP Checkout To YouTube Ads And More Platforms</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-11T21:08:29+00:00",
+      "fetched": "2026-12-12T10:49:50.133522+00:00"
+    },
+    {
+      "id": "64ac09b0-cb0d-4ecf-96e0-c99e6b3e2c56",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Publisher Traffic During Google\u2019s November Core Update \u2013 U.K. State Of Publishing 2026",
+      "link": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
+      "summary": "Fifty-two U.K. publishers recorded 972 million visits in November. Regional news sites fell 7.4%, digital publishers rose 8.2%, and Google's core update rolled out mid-month.\n\nThe post <a href=\"https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/\">Publisher Traffic During Google&#8217;s November Core Update \u2013 U.K. State Of Publishing 2026</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Jou",
+      "published": "2026-12-11T20:00:51+00:00",
+      "fetched": "2026-12-12T10:49:50.133548+00:00"
+    },
+    {
+      "id": "95496b56-bd4e-42d6-a379-716f3e63ad4b",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "YouTube Says Culture Starts Online \u2013 Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
+      "link": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
+      "summary": "YouTube's Culture & Trends report maps where demand builds before it becomes a keyword. Here's how PPC teams use it, and which numbers to check.\n\nThe post <a href=\"https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/\">YouTube Says Culture Starts Online \u2013 Paid Search Teams Hear About It Last</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-11T18:00:06+00:00",
+      "fetched": "2026-12-12T10:49:50.133565+00:00"
+    },
+    {
+      "id": "9c5e25b8-39fc-4b39-9789-18ca6b9da940",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/",
+      "summary": "A two-year comparison of the same websites shows how far organic search visits dropped, how little AI referrals made up and where total traffic landed.\n\nThe post <a href=\"https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/\">45% Of Sites That Lost Search Visits Still Grew Total Traffic</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-11T15:00:00+00:00",
+      "fetched": "2026-12-12T10:49:50.133587+00:00"
+    },
+    {
+      "id": "e93bc508-20e6-4553-a140-41dd1e9b8460",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Business Profile Vs. ChatGPT Business Hub \u2013 Ratings, Access & Reporting Compared via @sejournal, @lorenbaker",
+      "link": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/",
+      "summary": "ChatGPT lets businesses claim a profile. Here's what a team can adapt from Google and how to report both sets of numbers side by side.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/\">Google Business Profile Vs. ChatGPT Business Hub \u2013 Ratings, Access &#038; Reporting Compared</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-11T13:00:51+00:00",
+      "fetched": "2026-12-12T10:49:50.133601+00:00"
+    },
+    {
       "id": "85c030ca-0103-4ffc-ae1c-6367e39a2acb",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -164,62 +219,7 @@
       "summary": "Decide which bots to block, limit, or welcome so you can control crawl costs and keep your content visible in AI answers.\n\nThe post <a href=\"https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/\">The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-09T15:00:40+00:00",
       "fetched": "2026-12-10T09:05:36.621492+00:00"
-    },
-    {
-      "id": "242f9d2f-52ac-4280-b7a5-5f9948ce2173",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "30 AI Prompt Ideas & Examples For PPC (Updated November 2026) via @sejournal, @theshelleywalsh",
-      "link": "https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/",
-      "summary": "Explore 30 PPC prompts, including practical checks for recent bidding changes, AI Max traffic, generated ads, landing pages, and lead quality.\n\nThe post <a href=\"https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/\">30 AI Prompt Ideas &#038; Examples For PPC (Updated November 2026)</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-09T13:00:28+00:00",
-      "fetched": "2026-12-10T09:05:36.621510+00:00"
-    },
-    {
-      "id": "83eaef3a-cac8-4a08-83b2-8b2d962f0a22",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/google-search-inject/600766/",
-      "summary": "Google's SearchInject research identifies a way to detect and exclude content intended to manipulate AI Search.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-search-inject/600766/\">Google Published New Research On Blocking GEO AI SEO Spam</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-09T12:33:15+00:00",
-      "fetched": "2026-12-10T09:05:36.621522+00:00"
-    },
-    {
-      "id": "dbce32dd-b9a0-4d4e-992e-8e6fc74889c2",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
-      "link": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
-      "summary": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped.\n\nThe post <a href=\"https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/\">AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-09T06:00:43+00:00",
-      "fetched": "2026-12-10T09:05:36.621532+00:00"
-    },
-    {
-      "id": "83889cb2-44c7-42c7-86b5-2da84d8ac90f",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
-      "summary": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/\">Google Tests Ads For Early Research Questions In Search</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-08T23:05:08+00:00",
-      "fetched": "2026-12-09T05:12:06.442457+00:00"
-    },
-    {
-      "id": "14d066fd-c96a-4265-a062-7208bc353e95",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "How Did My 2026 SEO (AEO/GEO) Predictions Age? via @sejournal, @chrisgreenseo",
-      "link": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
-      "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/\">How Did My 2026 SEO (AEO/GEO) Predictions Age?</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-08T20:00:27+00:00",
-      "fetched": "2026-12-09T05:12:06.442477+00:00"
     }
   ],
-  "last_updated": "2026-12-11T10:41:54.080023+00:00"
+  "last_updated": "2026-12-12T10:49:50.867762+00:00"
 }
