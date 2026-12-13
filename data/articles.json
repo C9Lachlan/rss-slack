@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "id": "213a4171-0be4-4f30-95f3-4e60257a5a55",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google\u2019s Year In Search, A Fast Spam Update & AI Slop Signals \u2013 SEO Pulse via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
+      "summary": "A spam update finished fast, year-end figures show longer queries, and new slides cover Discover's AI slop signals.\n\nThe post <a href=\"https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/\">Google&#8217;s Year In Search, A Fast Spam Update &#038; AI Slop Signals \u2013 SEO Pulse</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-12T13:00:00+00:00",
+      "fetched": "2026-12-13T08:55:36.852723+00:00"
+    },
+    {
       "id": "be3d2e6b-54a3-4ea6-9b58-a40f65d90534",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -208,18 +219,7 @@
       "summary": "Follow-up tests in five languages show Claude weighs criteria like price differently depending on the language, which changes the brands it recommends and how confidently.\n\nThe post <a href=\"https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/\">Why Does AI Recommend Different Brands In Different Languages?</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-09T18:00:56+00:00",
       "fetched": "2026-12-10T09:05:36.621480+00:00"
-    },
-    {
-      "id": "5484e484-838f-4bec-9ae4-e32688066245",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt",
-      "link": "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
-      "summary": "Decide which bots to block, limit, or welcome so you can control crawl costs and keep your content visible in AI answers.\n\nThe post <a href=\"https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/\">The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-09T15:00:40+00:00",
-      "fetched": "2026-12-10T09:05:36.621492+00:00"
     }
   ],
-  "last_updated": "2026-12-12T10:49:50.867762+00:00"
+  "last_updated": "2026-12-13T08:55:37.917086+00:00"
 }
