@@ -1,6 +1,50 @@
 {
   "articles": [
     {
+      "id": "46255e5a-f763-4cf0-a738-bb98005228f7",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+      "summary": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners.\n\nThe post <a href=\"https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/\">ChatGPT Business Hub Guide Says Agents Can Publish Automatically</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-16T01:40:40+00:00",
+      "fetched": "2026-12-16T09:22:03.245721+00:00"
+    },
+    {
+      "id": "51cf4a06-b593-42b7-b49e-44830f229eb6",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
+      "summary": "New AI Max workflow updates include campaign filters and a banner recommending the Final URL suffix when Final URL expansion is on.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/\">Google Ads Adds AI Max Filters &#038; A Final URL Suffix Banner</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-15T19:14:43+00:00",
+      "fetched": "2026-12-16T09:22:03.245743+00:00"
+    },
+    {
+      "id": "07c3cb88-9e4d-4756-a394-e49cdb48e66e",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
+      "summary": "Merchant Center will try to fix small product images in accounts notified by email. Here's what it does and what's left.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/\">Google Will Turn On Image Fixes In Merchant Center Accounts</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-15T18:20:04+00:00",
+      "fetched": "2026-12-16T09:22:03.245760+00:00"
+    },
+    {
+      "id": "802b0726-d4f9-42a9-a420-2eae2b95a391",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Cloudflare Will Tell AI Services Which Pages You Have \u2013 On By Default From Jan. 15 via @sejournal, @slobodanmanic",
+      "link": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
+      "summary": "A page few websites link to is a page AI crawlers rarely reach. Cloudflare's new default setting tells AI services it exists.\n\nThe post <a href=\"https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/\">Cloudflare Will Tell AI Services Which Pages You Have \u2013 On By Default From Jan. 15</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-15T18:00:35+00:00",
+      "fetched": "2026-12-16T09:22:03.245780+00:00"
+    },
+    {
       "id": "2e4760bd-a7ed-4607-ad88-4ee25c04f58f",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -175,51 +219,7 @@
       "summary": "YouTube's Culture & Trends report maps where demand builds before it becomes a keyword. Here's how PPC teams use it, and which numbers to check.\n\nThe post <a href=\"https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/\">YouTube Says Culture Starts Online \u2013 Paid Search Teams Hear About It Last</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-11T18:00:06+00:00",
       "fetched": "2026-12-12T10:49:50.133565+00:00"
-    },
-    {
-      "id": "9c5e25b8-39fc-4b39-9789-18ca6b9da940",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/",
-      "summary": "A two-year comparison of the same websites shows how far organic search visits dropped, how little AI referrals made up and where total traffic landed.\n\nThe post <a href=\"https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/\">45% Of Sites That Lost Search Visits Still Grew Total Traffic</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-11T15:00:00+00:00",
-      "fetched": "2026-12-12T10:49:50.133587+00:00"
-    },
-    {
-      "id": "e93bc508-20e6-4553-a140-41dd1e9b8460",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Business Profile Vs. ChatGPT Business Hub \u2013 Ratings, Access & Reporting Compared via @sejournal, @lorenbaker",
-      "link": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/",
-      "summary": "ChatGPT lets businesses claim a profile. Here's what a team can adapt from Google and how to report both sets of numbers side by side.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/\">Google Business Profile Vs. ChatGPT Business Hub \u2013 Ratings, Access &#038; Reporting Compared</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-11T13:00:51+00:00",
-      "fetched": "2026-12-12T10:49:50.133601+00:00"
-    },
-    {
-      "id": "85c030ca-0103-4ffc-ae1c-6367e39a2acb",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
-      "summary": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/\">Google Puts AI Overview &#038; AI Mode Clicks In GA4 &#038; Search Console API</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-11T08:00:31+00:00",
-      "fetched": "2026-12-11T10:41:53.484663+00:00"
-    },
-    {
-      "id": "4101d68f-3425-491b-b66a-3e890acccf5c",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
-      "summary": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base.\n\nThe post <a href=\"https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/\">SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-11T06:30:40+00:00",
-      "fetched": "2026-12-11T10:41:53.484683+00:00"
     }
   ],
-  "last_updated": "2026-12-15T15:09:33.843957+00:00"
+  "last_updated": "2026-12-16T09:22:04.138350+00:00"
 }
