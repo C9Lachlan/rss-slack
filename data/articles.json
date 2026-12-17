@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "f4a4aec4-1af6-425e-9195-0b95529f3d33",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
+      "link": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/",
+      "summary": "Give shoppers a reason to return to out-of-stock product pages with restock alerts, and tell search engines when inventory is back.\n\nThe post <a href=\"https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/\">How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-17T18:00:58+00:00",
+      "fetched": "2026-12-17T23:59:42.124688+00:00"
+    },
+    {
+      "id": "7822bcc2-7089-4532-9f43-8a61456bf98e",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Now Counts The Clicks From AI Answers \u2013 I Said It Wouldn\u2019t via @sejournal, @DuaneForrester",
+      "link": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
+      "summary": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/\">Google Now Counts The Clicks From AI Answers \u2013 I Said It Wouldn\u2019t</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-17T16:00:56+00:00",
+      "fetched": "2026-12-17T23:59:42.124712+00:00"
+    },
+    {
+      "id": "deabb111-ef78-4b47-ae44-97aa6525d9ef",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "What To Keep & Drop In AI Search For 2027 \u2013 Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
+      "summary": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages.\n\nThe post <a href=\"https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/\">What To Keep &#038; Drop In AI Search For 2027 \u2013 Google, ChatGPT &#038; Agents</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-17T13:00:13+00:00",
+      "fetched": "2026-12-17T23:59:42.124728+00:00"
+    },
+    {
       "id": "fb0b3c7e-e677-49ce-bcbf-e5b971606f63",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -186,40 +219,7 @@
       "summary": "See which social posts draw traffic from Google and use Search Console data to guide your next videos, captions, and topics.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/\">Google Search Profiles Go Worldwide \u2013 Claim Yours &#038; Track Social Content In Search Console</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-15T15:00:59+00:00",
       "fetched": "2026-12-15T15:09:30.224490+00:00"
-    },
-    {
-      "id": "a32d52a4-bcb4-4f3d-8f25-2c593cdd5128",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Who Owns AI Search And How To Rethink Marketing Roles via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/",
-      "summary": "Nobody on most marketing teams owns AI search visibility. Jason Shafton explains how to fix that without adding headcount or abandoning SEO.\n\nThe post <a href=\"https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/\">Who Owns AI Search And How To Rethink Marketing Roles</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-15T13:00:25+00:00",
-      "fetched": "2026-12-15T15:09:30.224515+00:00"
-    },
-    {
-      "id": "fe6c413b-101d-4e02-ae35-8cf60cf96c00",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Updates Rater Guidelines With New Multi-Part Query Framework via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/google-updates-rater-guidelines-with-new-multi-part-query-framework/601642/",
-      "summary": "Google's updated rater guidelines introduces a new framework for understanding search queries and evaluating relevance.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-updates-rater-guidelines-with-new-multi-part-query-framework/601642/\">Google Updates Rater Guidelines With New Multi-Part Query Framework</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-15T12:05:38+00:00",
-      "fetched": "2026-12-15T15:09:30.224532+00:00"
-    },
-    {
-      "id": "ef3df6b2-a645-4791-81f9-1ed4c0ef7563",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "AI Assistants Told Shoppers To Wait For A Sale, Lovesac Says via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
-      "summary": "A retailer says AI assistants told shoppers to wait for a sale, and a site revision partly for AI search came as online sales fell.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/\">AI Assistants Told Shoppers To Wait For A Sale, Lovesac Says</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-15T00:24:26+00:00",
-      "fetched": "2026-12-15T15:09:30.224551+00:00"
     }
   ],
-  "last_updated": "2026-12-17T01:39:00.653187+00:00"
+  "last_updated": "2026-12-17T23:59:42.952845+00:00"
 }
