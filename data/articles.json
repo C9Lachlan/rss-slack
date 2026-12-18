@@ -1,6 +1,61 @@
 {
   "articles": [
     {
+      "id": "a288107b-a28e-4fdc-ba96-994fa0490d95",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "US State Of Publishing (Nov. 2026) \u2013 Search Isn\u2019t Dead Yet",
+      "link": "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/",
+      "summary": "U.S. publishers grew daily visits 9.4% in November as the midterms sent search demand soaring. Broadcasters won biggest. Search isn't dead yet.\n\nThe post <a href=\"https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/\">US State Of Publishing (Nov. 2026) \u2013 Search Isn&#8217;t Dead Yet</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-18T18:00:47+00:00",
+      "fetched": "2026-12-18T23:59:11.494599+00:00"
+    },
+    {
+      "id": "38a53e93-92dc-42aa-9d9f-4961898c749a",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways \u2013 None Show The Prompt via @sejournal, @TaylorDanRW",
+      "link": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
+      "summary": "Mixing Google clicks, Bing citations, and ChatGPT mentions skews AI visibility reporting, and none of the three shows what users asked.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/\">Google, Bing &#038; ChatGPT Count AI Visibility 3 Different Ways \u2013 None Show The Prompt</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-18T15:00:08+00:00",
+      "fetched": "2026-12-18T23:59:11.494620+00:00"
+    },
+    {
+      "id": "3966d00d-c068-405a-8fb9-55ac5816e3ba",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google\u2019s \u2018Googlebot Whisperer\u2019 Martin Splitt Leaves The Company via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/",
+      "summary": "Martin Splitt has left Google, saying its leadership and Search organization changed 'not in bad ways' but he no longer feels at home.\n\nThe post <a href=\"https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/\">Google&#8217;s &#8216;Googlebot Whisperer&#8217; Martin Splitt Leaves The Company</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-18T14:01:14+00:00",
+      "fetched": "2026-12-18T23:59:11.494634+00:00"
+    },
+    {
+      "id": "d1bd5920-54a3-431c-92b4-fd679e4e103b",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google\u2019s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
+      "summary": "Google's December core update is done. The nearest full weeks on either side of the rollout fall on holidays, and the feedback hashtag is posted.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/\">Google&#8217;s December 2026 Core Update Finishes Rolling Out</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-18T13:07:30+00:00",
+      "fetched": "2026-12-18T23:59:11.494650+00:00"
+    },
+    {
+      "id": "b97388b4-6571-425f-9a18-a956040d4199",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "How Many Conversions Sell A Car \u2013 The PPC Measurement Question To Ask via @sejournal, @gregjarboe",
+      "link": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/",
+      "summary": "Your cost per lead can drop while sales stall if Google Ads treats every form submission like a booked appointment.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/\">How Many Conversions Sell A Car \u2013 The PPC Measurement Question To Ask</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-18T13:00:27+00:00",
+      "fetched": "2026-12-18T23:59:11.494662+00:00"
+    },
+    {
       "id": "f4a4aec4-1af6-425e-9195-0b95529f3d33",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -164,62 +219,7 @@
       "summary": "Keep post-Christmas ads running to reach gift card shoppers and avoid spending January getting Google and Meta campaigns back up to speed.\n\nThe post <a href=\"https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/\">Don&#8217;t Turn Off Paid Media On Dec. 26 \u2013 A Q5 Playbook For Post-Holiday Sales</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-16T13:00:16+00:00",
       "fetched": "2026-12-17T01:38:59.796703+00:00"
-    },
-    {
-      "id": "46255e5a-f763-4cf0-a738-bb98005228f7",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
-      "summary": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners.\n\nThe post <a href=\"https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/\">ChatGPT Business Hub Guide Says Agents Can Publish Automatically</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T01:40:40+00:00",
-      "fetched": "2026-12-16T09:22:03.245721+00:00"
-    },
-    {
-      "id": "51cf4a06-b593-42b7-b49e-44830f229eb6",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
-      "summary": "New AI Max workflow updates include campaign filters and a banner recommending the Final URL suffix when Final URL expansion is on.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/\">Google Ads Adds AI Max Filters &#038; A Final URL Suffix Banner</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-15T19:14:43+00:00",
-      "fetched": "2026-12-16T09:22:03.245743+00:00"
-    },
-    {
-      "id": "07c3cb88-9e4d-4756-a394-e49cdb48e66e",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
-      "summary": "Merchant Center will try to fix small product images in accounts notified by email. Here's what it does and what's left.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/\">Google Will Turn On Image Fixes In Merchant Center Accounts</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-15T18:20:04+00:00",
-      "fetched": "2026-12-16T09:22:03.245760+00:00"
-    },
-    {
-      "id": "802b0726-d4f9-42a9-a420-2eae2b95a391",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Cloudflare Will Tell AI Services Which Pages You Have \u2013 On By Default From Jan. 15 via @sejournal, @slobodanmanic",
-      "link": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
-      "summary": "A page few websites link to is a page AI crawlers rarely reach. Cloudflare's new default setting tells AI services it exists.\n\nThe post <a href=\"https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/\">Cloudflare Will Tell AI Services Which Pages You Have \u2013 On By Default From Jan. 15</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-15T18:00:35+00:00",
-      "fetched": "2026-12-16T09:22:03.245780+00:00"
-    },
-    {
-      "id": "2e4760bd-a7ed-4607-ad88-4ee25c04f58f",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Search Profiles Go Worldwide \u2013 Claim Yours & Track Social Content In Search Console via @sejournal, @ClaraSoteras",
-      "link": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
-      "summary": "See which social posts draw traffic from Google and use Search Console data to guide your next videos, captions, and topics.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/\">Google Search Profiles Go Worldwide \u2013 Claim Yours &#038; Track Social Content In Search Console</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-15T15:00:59+00:00",
-      "fetched": "2026-12-15T15:09:30.224490+00:00"
     }
   ],
-  "last_updated": "2026-12-17T23:59:42.952845+00:00"
+  "last_updated": "2026-12-18T23:59:12.263417+00:00"
 }
