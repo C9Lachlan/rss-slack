@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "id": "d25110be-b610-48da-aa73-4dea48e0c360",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "2 Core Updates, A Rank Check Wall & GA4\u2019s AI Report \u2013 SEO Pulse via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+      "summary": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks.\n\nThe post <a href=\"https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/\">2 Core Updates, A Rank Check Wall &#038; GA4&#8217;s AI Report \u2013 SEO Pulse</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-19T13:00:00+00:00",
+      "fetched": "2026-12-19T23:38:14.751156+00:00"
+    },
+    {
       "id": "a288107b-a28e-4fdc-ba96-994fa0490d95",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -208,18 +219,7 @@
       "summary": "Why evergreen articles can rank in Google's AI Overviews in less than 24 hours.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/\">AI SEO Tip: Google AI Search Likes Fresh Evergreen Content</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-16T13:16:20+00:00",
       "fetched": "2026-12-17T01:38:59.796682+00:00"
-    },
-    {
-      "id": "048eb068-5f56-4d40-b0b7-85ff413e0504",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Don\u2019t Turn Off Paid Media On Dec. 26 \u2013 A Q5 Playbook For Post-Holiday Sales via @sejournal, @tonyadam",
-      "link": "https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/",
-      "summary": "Keep post-Christmas ads running to reach gift card shoppers and avoid spending January getting Google and Meta campaigns back up to speed.\n\nThe post <a href=\"https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/\">Don&#8217;t Turn Off Paid Media On Dec. 26 \u2013 A Q5 Playbook For Post-Holiday Sales</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T13:00:16+00:00",
-      "fetched": "2026-12-17T01:38:59.796703+00:00"
     }
   ],
-  "last_updated": "2026-12-18T23:59:12.263417+00:00"
+  "last_updated": "2026-12-19T23:38:15.564951+00:00"
 }
