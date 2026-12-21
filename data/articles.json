@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "id": "ac55d196-0304-4ba5-855d-56c6142f83e9",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+      "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/\">Google Cloud Tells Sites To Publish Markdown &#038; llms.txt For AI Bots</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-20T13:04:43+00:00",
+      "fetched": "2026-12-21T00:00:57.570266+00:00"
+    },
+    {
       "id": "d25110be-b610-48da-aa73-4dea48e0c360",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -208,18 +219,7 @@
       "summary": "New year-end bot data shows Google's share of verified bot traffic shrank, while search and AI training crawlers reached similar shares.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/\">Google Sent A Smaller Share Of Verified Bot Traffic In 2026</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-16T14:00:45+00:00",
       "fetched": "2026-12-17T01:38:59.796654+00:00"
-    },
-    {
-      "id": "820307c7-29f6-40ef-b6fa-e3e16ac92548",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
-      "summary": "Why evergreen articles can rank in Google's AI Overviews in less than 24 hours.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/\">AI SEO Tip: Google AI Search Likes Fresh Evergreen Content</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T13:16:20+00:00",
-      "fetched": "2026-12-17T01:38:59.796682+00:00"
     }
   ],
-  "last_updated": "2026-12-19T23:38:15.564951+00:00"
+  "last_updated": "2026-12-21T00:00:58.127005+00:00"
 }
