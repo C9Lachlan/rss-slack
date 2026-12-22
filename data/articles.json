@@ -1,6 +1,72 @@
 {
   "articles": [
     {
+      "id": "d2f96eff-e103-4655-8a08-787cc967db4c",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Traffic Drop Or Market Dip? Google Analytics\u2019 AI Adds Trends Data via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
+      "summary": "Google Analytics' AI assistant now pulls in Google Trends data, letting you ask whether an organic traffic drop matches lower search interest in your category.\n\nThe post <a href=\"https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/\">Traffic Drop Or Market Dip? Google Analytics&#8217; AI Adds Trends Data</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-21T23:26:35+00:00",
+      "fetched": "2026-12-22T02:28:04.633686+00:00"
+    },
+    {
+      "id": "8ef98332-9efb-49d0-8997-99089028e880",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Says Some AI Overviews Can Reflect The Web\u2019s Slant via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
+      "summary": "Google says AI Overviews can reflect the web's slant on some open-ended questions.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/\">Google Says Some AI Overviews Can Reflect The Web&#8217;s Slant</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-21T22:15:22+00:00",
+      "fetched": "2026-12-22T02:28:04.633710+00:00"
+    },
+    {
+      "id": "bc5cc55f-44a0-4273-8c2e-7ab3a963572b",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Your Direct Traffic May Be Mostly Link Clicks, Google\u2019s Mueller Says via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
+      "summary": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate.\n\nThe post <a href=\"https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/\">Your Direct Traffic May Be Mostly Link Clicks, Google&#8217;s Mueller Says</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-21T21:23:20+00:00",
+      "fetched": "2026-12-22T02:28:04.633726+00:00"
+    },
+    {
+      "id": "10db301b-4ec5-4eef-8a3a-5185344a2971",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "WordPress SEO Checklist For 2027 \u2013 14 Steps Before You Launch via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
+      "summary": "Learn the WordPress SEO fundamentals that separate high-performing sites from those buried in search results.\n\nThe post <a href=\"https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/\">WordPress SEO Checklist For 2027 \u2013 14 Steps Before You Launch</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-21T18:00:46+00:00",
+      "fetched": "2026-12-22T02:28:04.633747+00:00"
+    },
+    {
+      "id": "c6bff806-7363-4ea9-a0f1-74ffdba767f4",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Smart Bidding Needs Clean Conversion Data \u2013 6 Checks Before You Switch via @sejournal, @timothyjjensen",
+      "link": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
+      "summary": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads\n\nThe post <a href=\"https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/\">Smart Bidding Needs Clean Conversion Data \u2013 6 Checks Before You Switch</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-21T15:00:35+00:00",
+      "fetched": "2026-12-22T02:28:04.633761+00:00"
+    },
+    {
+      "id": "ebc10577-2da8-40cf-b41d-1619fbc885d2",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "20 SEO & AI Search Experts\u2019 Advice For 2027: What To Stop Doing & What To Do Instead via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/",
+      "summary": "We asked 20 SEO and AI search experts for the one thing to stop doing in 2027. Their answers favor fundamentals, honest measurement, and brand.\n\nThe post <a href=\"https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/\">20 SEO &#038; AI Search Experts&#8217; Advice For 2027: What To Stop Doing &#038; What To Do Instead</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-21T13:00:03+00:00",
+      "fetched": "2026-12-22T02:28:04.633774+00:00"
+    },
+    {
       "id": "ac55d196-0304-4ba5-855d-56c6142f83e9",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -153,73 +219,7 @@
       "summary": "Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. General availability begins in Q1 2027.\n\nThe post <a href=\"https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/\">Alchemer Launches Iris, an AI-Native Customer Feedback Platform</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-16T20:31:40+00:00",
       "fetched": "2026-12-17T01:38:59.796491+00:00"
-    },
-    {
-      "id": "cc4a8b25-a0dd-4e17-aec9-43c32348154a",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Ads Accounts Can Be Over-Optimized \u2013 4 Signs Efficiency Is Costing You Growth",
-      "link": "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/",
-      "summary": "Spot when tight Google Ads controls stall growth and use a dedicated test budget to reach new customers.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/\">Google Ads Accounts Can Be Over-Optimized \u2013 4 Signs Efficiency Is Costing You Growth</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T20:00:37+00:00",
-      "fetched": "2026-12-17T01:38:59.796553+00:00"
-    },
-    {
-      "id": "4534547f-cfa9-4756-832c-b62092bf4792",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Integrated Marketing Starts With One Market Story \u2013 Most Teams Skip It",
-      "link": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
-      "summary": "Connect your marketing channels around a shared story, aligned teams, and CRM data to build buyer journeys that keep moving.\n\nThe post <a href=\"https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/\">Integrated Marketing Starts With One Market Story \u2013 Most Teams Skip It</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T18:00:00+00:00",
-      "fetched": "2026-12-17T01:38:59.796573+00:00"
-    },
-    {
-      "id": "da1e30f4-1615-4c0c-a709-ab05b28707d5",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
-      "summary": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/\">Google&#8217;s December Core Update Rolling Out. It Started On Dec. 2</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T16:53:11+00:00",
-      "fetched": "2026-12-17T01:38:59.796589+00:00"
-    },
-    {
-      "id": "325d30e9-74b5-497b-9a1c-db42f5cdc17b",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/",
-      "summary": "In one comparison of 64 U.S. software searches, Google's AI Overviews almost stopped linking \"best\" lists that name their publisher's own product.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/\">Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T16:03:28+00:00",
-      "fetched": "2026-12-17T01:38:59.796618+00:00"
-    },
-    {
-      "id": "3ef812f0-2648-484a-bd57-d19961ffdf70",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s Quality Rater Guidelines Update Is Not Minor As Claimed \u2013 4 Changes Compared via @sejournal, @marie_haynes",
-      "link": "https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/",
-      "summary": "Audit your pages against Google's updated rater guidelines: working functionality, truly current information, honest claims, and answers that cover every part of a complex query.\n\nThe post <a href=\"https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/\">Google&#8217;s Quality Rater Guidelines Update Is Not Minor As Claimed \u2013 4 Changes Compared</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine ",
-      "published": "2026-12-16T16:00:30+00:00",
-      "fetched": "2026-12-17T01:38:59.796638+00:00"
-    },
-    {
-      "id": "d1d500f0-9bd1-4c25-893a-e47891f5bb1e",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026 via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
-      "summary": "New year-end bot data shows Google's share of verified bot traffic shrank, while search and AI training crawlers reached similar shares.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/\">Google Sent A Smaller Share Of Verified Bot Traffic In 2026</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T14:00:45+00:00",
-      "fetched": "2026-12-17T01:38:59.796654+00:00"
     }
   ],
-  "last_updated": "2026-12-21T00:00:58.127005+00:00"
+  "last_updated": "2026-12-22T02:28:05.453135+00:00"
 }
