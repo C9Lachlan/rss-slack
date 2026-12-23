@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "275c43c3-d9a7-4cd4-925e-8a14b6921527",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
+      "summary": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine.\n\nThe post <a href=\"https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/\">Your WordPress New-Tab Links May Still Send No Referrer</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T00:30:00+00:00",
+      "fetched": "2026-12-23T00:52:11.015576+00:00"
+    },
+    {
+      "id": "02694fef-424a-408f-aec5-53de92985637",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
+      "summary": "AI search labels are spreading in search job titles while openings stay about level. Most titles with new labels also name SEO or organic search.\n\nThe post <a href=\"https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/\">SEO &#038; AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-22T23:30:00+00:00",
+      "fetched": "2026-12-23T00:52:11.015592+00:00"
+    },
+    {
+      "id": "903ce61b-2400-41f6-959d-677d6d179eff",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
+      "summary": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/\">Google Visibility In December: Reddit Down, Yelp And YouTube Up</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-22T22:30:00+00:00",
+      "fetched": "2026-12-23T00:52:11.015604+00:00"
+    },
+    {
+      "id": "a89b437d-45d6-48c2-8a78-6d68fe289de2",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+      "summary": "Google runs a Search Console MCP server that lets AI assistants query performance data. It isn't on Google's list of supported MCP servers.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/\">Google Server Lets AI Assistants Query Search Console Data</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-22T21:09:52+00:00",
+      "fetched": "2026-12-23T00:52:11.015620+00:00"
+    },
+    {
+      "id": "1a8fe99e-e998-493d-b187-6de44296b9d4",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Your AI Prompt Isn\u2019t The Search Query via @sejournal, @chrisgreenseo",
+      "link": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
+      "summary": "How much does ChatGPT memory change what gets recommended? Chris Green tested one prompt across four accounts with different histories. Here's what shifted.\n\nThe post <a href=\"https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/\">Your AI Prompt Isn\u2019t The Search Query</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-22T20:00:30+00:00",
+      "fetched": "2026-12-23T00:52:11.015632+00:00"
+    },
+    {
+      "id": "79123fbd-8752-4128-9bf6-be6ab141dca1",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "1 PMax Campaign, 3 ROAS Numbers \u2013 How We Use Each One",
+      "link": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
+      "summary": "A geographic holdout test gave one advertiser reason to halve PMax spend and raise bidding targets after the ads appeared to fall short of break-even.\n\nThe post <a href=\"https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/\">1 PMax Campaign, 3 ROAS Numbers \u2013 How We Use Each One</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-22T18:00:38+00:00",
+      "fetched": "2026-12-23T00:52:11.015643+00:00"
+    },
+    {
+      "id": "8786dbd9-9177-4411-9947-2ff0e165303a",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
+      "link": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
+      "summary": "Set ownership rules and test verification with a mix of franchise and corporate locations before rolling out ChatGPT Business Hub across your network.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/\">How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-22T15:00:57+00:00",
+      "fetched": "2026-12-23T00:52:11.015655+00:00"
+    },
+    {
+      "id": "4b91c5ec-014b-4816-9bf5-a3b2a04e8bb5",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "AI Can\u2019t Recommend What It Can\u2019t Verify \u2013 AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
+      "summary": "AI mentions don't show foot traffic. At SEJ Live, Steve Wiideman and Allison Townsend shared what local businesses can track instead.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/\">AI Can&#8217;t Recommend What It Can&#8217;t Verify \u2013 AI Visibility Is A Vanity Metric</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-22T13:00:32+00:00",
+      "fetched": "2026-12-23T00:52:11.015672+00:00"
+    },
+    {
       "id": "d2f96eff-e103-4655-8a08-787cc967db4c",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -131,95 +219,7 @@
       "summary": "Google's December core update is done. The nearest full weeks on either side of the rollout fall on holidays, and the feedback hashtag is posted.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/\">Google&#8217;s December 2026 Core Update Finishes Rolling Out</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-18T13:07:30+00:00",
       "fetched": "2026-12-18T23:59:11.494650+00:00"
-    },
-    {
-      "id": "b97388b4-6571-425f-9a18-a956040d4199",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "How Many Conversions Sell A Car \u2013 The PPC Measurement Question To Ask via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/",
-      "summary": "Your cost per lead can drop while sales stall if Google Ads treats every form submission like a booked appointment.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/\">How Many Conversions Sell A Car \u2013 The PPC Measurement Question To Ask</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-18T13:00:27+00:00",
-      "fetched": "2026-12-18T23:59:11.494662+00:00"
-    },
-    {
-      "id": "f4a4aec4-1af6-425e-9195-0b95529f3d33",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
-      "link": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/",
-      "summary": "Give shoppers a reason to return to out-of-stock product pages with restock alerts, and tell search engines when inventory is back.\n\nThe post <a href=\"https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/\">How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-17T18:00:58+00:00",
-      "fetched": "2026-12-17T23:59:42.124688+00:00"
-    },
-    {
-      "id": "7822bcc2-7089-4532-9f43-8a61456bf98e",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Now Counts The Clicks From AI Answers \u2013 I Said It Wouldn\u2019t via @sejournal, @DuaneForrester",
-      "link": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
-      "summary": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/\">Google Now Counts The Clicks From AI Answers \u2013 I Said It Wouldn\u2019t</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-17T16:00:56+00:00",
-      "fetched": "2026-12-17T23:59:42.124712+00:00"
-    },
-    {
-      "id": "deabb111-ef78-4b47-ae44-97aa6525d9ef",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "What To Keep & Drop In AI Search For 2027 \u2013 Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
-      "summary": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages.\n\nThe post <a href=\"https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/\">What To Keep &#038; Drop In AI Search For 2027 \u2013 Google, ChatGPT &#038; Agents</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-17T13:00:13+00:00",
-      "fetched": "2026-12-17T23:59:42.124728+00:00"
-    },
-    {
-      "id": "fb0b3c7e-e677-49ce-bcbf-e5b971606f63",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
-      "summary": "Rank tracking vendors say their signed-out checks of Google now hit a sign-in page instead of deeper results, after the first few pages.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/\">Google Rank Trackers Hit A Sign-In Wall After 30 Results</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-17T01:36:10+00:00",
-      "fetched": "2026-12-17T01:38:59.796426+00:00"
-    },
-    {
-      "id": "619ebd8c-1dde-4fae-b328-6c604d3a12b0",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson",
-      "link": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/",
-      "summary": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/\">Google Ads Rolls Out New Search Insights Report</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T23:50:38+00:00",
-      "fetched": "2026-12-17T01:38:59.796450+00:00"
-    },
-    {
-      "id": "80deef7b-1201-43ae-9329-0f81aee02f1e",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Announces January Core Update With December\u2019s Still Rolling Out via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
-      "summary": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-january-2027-core-update/601905/\">Google Announces January Core Update With December&#8217;s Still Rolling Out</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T23:20:13+00:00",
-      "fetched": "2026-12-17T01:38:59.796469+00:00"
-    },
-    {
-      "id": "4ae5f8dd-4881-420b-931a-651a41cba6ca",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Alchemer Launches Iris, an AI-Native Customer Feedback Platform",
-      "link": "https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/",
-      "summary": "Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. General availability begins in Q1 2027.\n\nThe post <a href=\"https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/\">Alchemer Launches Iris, an AI-Native Customer Feedback Platform</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-16T20:31:40+00:00",
-      "fetched": "2026-12-17T01:38:59.796491+00:00"
     }
   ],
-  "last_updated": "2026-12-22T02:28:05.453135+00:00"
+  "last_updated": "2026-12-23T00:52:15.415918+00:00"
 }
