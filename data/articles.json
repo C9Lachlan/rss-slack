@@ -1,6 +1,105 @@
 {
   "articles": [
     {
+      "id": "1aa6f3f8-9e83-4d8c-b662-eee7034193b1",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+      "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice.\n\nThe post <a href=\"https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/\">Major Brand Accused Of Prompt Injection Over Its AI Agent File</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T23:22:03+00:00",
+      "fetched": "2026-12-24T01:00:00.176916+00:00"
+    },
+    {
+      "id": "c9307775-5402-4527-8e64-8d73fc817702",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
+      "summary": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect.\n\nThe post <a href=\"https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/\">Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T21:34:31+00:00",
+      "fetched": "2026-12-24T01:00:00.176940+00:00"
+    },
+    {
+      "id": "697e5383-cd7b-483d-a20c-45ea01c3dc1e",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Holiday Gift Orders Skew Google Ads Data \u2013 5 Settings To Fix Before January via @sejournal, @gregjarboe",
+      "link": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
+      "summary": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations.\n\nThe post <a href=\"https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/\">Holiday Gift Orders Skew Google Ads Data \u2013 5 Settings To Fix Before January</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T20:00:43+00:00",
+      "fetched": "2026-12-24T01:00:00.176960+00:00"
+    },
+    {
+      "id": "7235374f-e037-408a-afe5-7bd04ffeb09f",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Marketing Problem Or Product Problem \u2013 We Paused Ads In 12 States To Find Out",
+      "link": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
+      "summary": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect.\n\nThe post <a href=\"https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/\">Marketing Problem Or Product Problem \u2013 We Paused Ads In 12 States To Find Out</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T18:00:42+00:00",
+      "fetched": "2026-12-24T01:00:00.176983+00:00"
+    },
+    {
+      "id": "b2e25056-8afc-4e05-9904-93ac10937c7e",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
+      "summary": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you.\n\nThe post <a href=\"https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/\">Dynamic Callouts Can Now Run As Google Ads Headlines</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T16:30:00+00:00",
+      "fetched": "2026-12-24T01:00:00.177001+00:00"
+    },
+    {
+      "id": "fbdbe8ab-b52c-4e21-a950-912f5157ce65",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell",
+      "link": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
+      "summary": "Your locations can rank first in local search and still get skipped by AI assistants. Track these four KPIs to find out which ones.\n\nThe post <a href=\"https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/\">2027 Local Search: The New KPIs Replacing Rank Tracking</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T15:04:45+00:00",
+      "fetched": "2026-12-24T01:00:00.177017+00:00"
+    },
+    {
+      "id": "74b18d88-1788-4f64-af9b-014028f3df7b",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt",
+      "link": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
+      "summary": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit.\n\nThe post <a href=\"https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/\">Stop Chasing Prompt Volume And Start Understanding Customer Problems</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T15:00:39+00:00",
+      "fetched": "2026-12-24T01:00:00.177033+00:00"
+    },
+    {
+      "id": "4bd4b14b-8a2d-4278-95da-a74f6011eb4a",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
+      "summary": "Google plans to require permission for AI agents in Display & Video 360. The policies also cover Search Ads 360, but don't list Google Ads.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/\">Google To Require Permission For AI Agents In Display &#038; Video 360</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T13:04:55+00:00",
+      "fetched": "2026-12-24T01:00:00.177057+00:00"
+    },
+    {
+      "id": "c9f9075b-b9e5-44b6-9137-82c55cabf596",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix)",
+      "link": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/",
+      "summary": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete.\n\nThe post <a href=\"https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/\">Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix)</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-23T13:00:43+00:00",
+      "fetched": "2026-12-24T01:00:00.177074+00:00"
+    },
+    {
       "id": "275c43c3-d9a7-4cd4-925e-8a14b6921527",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -120,106 +219,7 @@
       "summary": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate.\n\nThe post <a href=\"https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/\">Your Direct Traffic May Be Mostly Link Clicks, Google&#8217;s Mueller Says</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-21T21:23:20+00:00",
       "fetched": "2026-12-22T02:28:04.633726+00:00"
-    },
-    {
-      "id": "10db301b-4ec5-4eef-8a3a-5185344a2971",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "WordPress SEO Checklist For 2027 \u2013 14 Steps Before You Launch via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
-      "summary": "Learn the WordPress SEO fundamentals that separate high-performing sites from those buried in search results.\n\nThe post <a href=\"https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/\">WordPress SEO Checklist For 2027 \u2013 14 Steps Before You Launch</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-21T18:00:46+00:00",
-      "fetched": "2026-12-22T02:28:04.633747+00:00"
-    },
-    {
-      "id": "c6bff806-7363-4ea9-a0f1-74ffdba767f4",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Smart Bidding Needs Clean Conversion Data \u2013 6 Checks Before You Switch via @sejournal, @timothyjjensen",
-      "link": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
-      "summary": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads\n\nThe post <a href=\"https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/\">Smart Bidding Needs Clean Conversion Data \u2013 6 Checks Before You Switch</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-21T15:00:35+00:00",
-      "fetched": "2026-12-22T02:28:04.633761+00:00"
-    },
-    {
-      "id": "ebc10577-2da8-40cf-b41d-1619fbc885d2",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "20 SEO & AI Search Experts\u2019 Advice For 2027: What To Stop Doing & What To Do Instead via @sejournal, @theshelleywalsh",
-      "link": "https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/",
-      "summary": "We asked 20 SEO and AI search experts for the one thing to stop doing in 2027. Their answers favor fundamentals, honest measurement, and brand.\n\nThe post <a href=\"https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/\">20 SEO &#038; AI Search Experts&#8217; Advice For 2027: What To Stop Doing &#038; What To Do Instead</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-21T13:00:03+00:00",
-      "fetched": "2026-12-22T02:28:04.633774+00:00"
-    },
-    {
-      "id": "ac55d196-0304-4ba5-855d-56c6142f83e9",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
-      "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/\">Google Cloud Tells Sites To Publish Markdown &#038; llms.txt For AI Bots</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-20T13:04:43+00:00",
-      "fetched": "2026-12-21T00:00:57.570266+00:00"
-    },
-    {
-      "id": "d25110be-b610-48da-aa73-4dea48e0c360",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "2 Core Updates, A Rank Check Wall & GA4\u2019s AI Report \u2013 SEO Pulse via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
-      "summary": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks.\n\nThe post <a href=\"https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/\">2 Core Updates, A Rank Check Wall &#038; GA4&#8217;s AI Report \u2013 SEO Pulse</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-19T13:00:00+00:00",
-      "fetched": "2026-12-19T23:38:14.751156+00:00"
-    },
-    {
-      "id": "a288107b-a28e-4fdc-ba96-994fa0490d95",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "US State Of Publishing (Nov. 2026) \u2013 Search Isn\u2019t Dead Yet",
-      "link": "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/",
-      "summary": "U.S. publishers grew daily visits 9.4% in November as the midterms sent search demand soaring. Broadcasters won biggest. Search isn't dead yet.\n\nThe post <a href=\"https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/\">US State Of Publishing (Nov. 2026) \u2013 Search Isn&#8217;t Dead Yet</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-18T18:00:47+00:00",
-      "fetched": "2026-12-18T23:59:11.494599+00:00"
-    },
-    {
-      "id": "38a53e93-92dc-42aa-9d9f-4961898c749a",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways \u2013 None Show The Prompt via @sejournal, @TaylorDanRW",
-      "link": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
-      "summary": "Mixing Google clicks, Bing citations, and ChatGPT mentions skews AI visibility reporting, and none of the three shows what users asked.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/\">Google, Bing &#038; ChatGPT Count AI Visibility 3 Different Ways \u2013 None Show The Prompt</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-18T15:00:08+00:00",
-      "fetched": "2026-12-18T23:59:11.494620+00:00"
-    },
-    {
-      "id": "3966d00d-c068-405a-8fb9-55ac5816e3ba",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s \u2018Googlebot Whisperer\u2019 Martin Splitt Leaves The Company via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/",
-      "summary": "Martin Splitt has left Google, saying its leadership and Search organization changed 'not in bad ways' but he no longer feels at home.\n\nThe post <a href=\"https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/\">Google&#8217;s &#8216;Googlebot Whisperer&#8217; Martin Splitt Leaves The Company</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-18T14:01:14+00:00",
-      "fetched": "2026-12-18T23:59:11.494634+00:00"
-    },
-    {
-      "id": "d1bd5920-54a3-431c-92b4-fd679e4e103b",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google\u2019s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
-      "summary": "Google's December core update is done. The nearest full weeks on either side of the rollout fall on holidays, and the feedback hashtag is posted.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/\">Google&#8217;s December 2026 Core Update Finishes Rolling Out</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-18T13:07:30+00:00",
-      "fetched": "2026-12-18T23:59:11.494650+00:00"
     }
   ],
-  "last_updated": "2026-12-23T00:52:15.415918+00:00"
+  "last_updated": "2026-12-24T01:00:01.040151+00:00"
 }
