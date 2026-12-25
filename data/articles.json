@@ -1,6 +1,72 @@
 {
   "articles": [
     {
+      "id": "3856f69c-177b-4bb4-8075-baefe1960f37",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Mueller\u2019s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
+      "summary": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them.\n\nThe post <a href=\"https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/\">Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-25T00:52:47+00:00",
+      "fetched": "2026-12-25T00:57:15.208434+00:00"
+    },
+    {
+      "id": "0c3ce614-4b01-4b04-80ba-15874b52d2c1",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
+      "summary": "Google researchers use tuples to examine how a website's relationships can affect the trustworthiness of AI search answers.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/\">Google Research Uses Tuples To Evaluate Sources In AI Answers</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-24T20:21:41+00:00",
+      "fetched": "2026-12-25T00:57:15.208449+00:00"
+    },
+    {
+      "id": "18f4c175-5ac8-4f1f-b0bd-c2f0f3939901",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Track Santa On Christmas Eve 2026 (Via NORAD & Google) via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
+      "summary": "Santa is on his way, and you can watch him travel across the globe on a live map.\n\nThe post <a href=\"https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/\">Track Santa On Christmas Eve 2026 (Via NORAD &#038; Google)</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-24T18:00:50+00:00",
+      "fetched": "2026-12-25T00:57:15.208460+00:00"
+    },
+    {
+      "id": "b73d9c3a-708c-4f24-9a0b-b831f4e6e168",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
+      "link": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
+      "summary": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you.\n\nThe post <a href=\"https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/\">An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-24T15:00:25+00:00",
+      "fetched": "2026-12-25T00:57:15.208473+00:00"
+    },
+    {
+      "id": "e1ef6246-0dd7-48f4-8233-e2e57bd76253",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "AI Visibility Without Sentiment Is Missing The Critical Metric \u2013 Findings From 46,621 Datapoints",
+      "link": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
+      "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/\">AI Visibility Without Sentiment Is Missing The Critical Metric \u2013 Findings From 46,621 Datapoints</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-24T13:00:44+00:00",
+      "fetched": "2026-12-25T00:57:15.208484+00:00"
+    },
+    {
+      "id": "b0ce9e26-8586-4042-897a-711bdb20a6ad",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+      "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes.\n\nThe post <a href=\"https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/\">Gemini App Can Change Google Ads Daily Budgets, Google Says</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-24T01:08:15+00:00",
+      "fetched": "2026-12-25T00:57:15.208493+00:00"
+    },
+    {
       "id": "1aa6f3f8-9e83-4d8c-b662-eee7034193b1",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -153,73 +219,7 @@
       "summary": "How much does ChatGPT memory change what gets recommended? Chris Green tested one prompt across four accounts with different histories. Here's what shifted.\n\nThe post <a href=\"https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/\">Your AI Prompt Isn\u2019t The Search Query</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-22T20:00:30+00:00",
       "fetched": "2026-12-23T00:52:11.015632+00:00"
-    },
-    {
-      "id": "79123fbd-8752-4128-9bf6-be6ab141dca1",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "1 PMax Campaign, 3 ROAS Numbers \u2013 How We Use Each One",
-      "link": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
-      "summary": "A geographic holdout test gave one advertiser reason to halve PMax spend and raise bidding targets after the ads appeared to fall short of break-even.\n\nThe post <a href=\"https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/\">1 PMax Campaign, 3 ROAS Numbers \u2013 How We Use Each One</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-22T18:00:38+00:00",
-      "fetched": "2026-12-23T00:52:11.015643+00:00"
-    },
-    {
-      "id": "8786dbd9-9177-4411-9947-2ff0e165303a",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
-      "link": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
-      "summary": "Set ownership rules and test verification with a mix of franchise and corporate locations before rolling out ChatGPT Business Hub across your network.\n\nThe post <a href=\"https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/\">How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-22T15:00:57+00:00",
-      "fetched": "2026-12-23T00:52:11.015655+00:00"
-    },
-    {
-      "id": "4b91c5ec-014b-4816-9bf5-a3b2a04e8bb5",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "AI Can\u2019t Recommend What It Can\u2019t Verify \u2013 AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh",
-      "link": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
-      "summary": "AI mentions don't show foot traffic. At SEJ Live, Steve Wiideman and Allison Townsend shared what local businesses can track instead.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/\">AI Can&#8217;t Recommend What It Can&#8217;t Verify \u2013 AI Visibility Is A Vanity Metric</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-22T13:00:32+00:00",
-      "fetched": "2026-12-23T00:52:11.015672+00:00"
-    },
-    {
-      "id": "d2f96eff-e103-4655-8a08-787cc967db4c",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Traffic Drop Or Market Dip? Google Analytics\u2019 AI Adds Trends Data via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
-      "summary": "Google Analytics' AI assistant now pulls in Google Trends data, letting you ask whether an organic traffic drop matches lower search interest in your category.\n\nThe post <a href=\"https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/\">Traffic Drop Or Market Dip? Google Analytics&#8217; AI Adds Trends Data</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-21T23:26:35+00:00",
-      "fetched": "2026-12-22T02:28:04.633686+00:00"
-    },
-    {
-      "id": "8ef98332-9efb-49d0-8997-99089028e880",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Says Some AI Overviews Can Reflect The Web\u2019s Slant via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
-      "summary": "Google says AI Overviews can reflect the web's slant on some open-ended questions.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/\">Google Says Some AI Overviews Can Reflect The Web&#8217;s Slant</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-21T22:15:22+00:00",
-      "fetched": "2026-12-22T02:28:04.633710+00:00"
-    },
-    {
-      "id": "bc5cc55f-44a0-4273-8c2e-7ab3a963572b",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Your Direct Traffic May Be Mostly Link Clicks, Google\u2019s Mueller Says via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
-      "summary": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate.\n\nThe post <a href=\"https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/\">Your Direct Traffic May Be Mostly Link Clicks, Google&#8217;s Mueller Says</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-21T21:23:20+00:00",
-      "fetched": "2026-12-22T02:28:04.633726+00:00"
     }
   ],
-  "last_updated": "2026-12-24T01:00:01.040151+00:00"
+  "last_updated": "2026-12-25T00:57:16.099949+00:00"
 }
