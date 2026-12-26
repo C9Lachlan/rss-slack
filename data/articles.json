@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "id": "d8d4e740-f1d2-4bdc-b858-0c9ec32676df",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "All SEOs Want For Christmas \u2013 6 More Things From Google via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
+      "summary": "Our Thanksgiving wish came true within a week. So here's our Christmas list, from gift tags on AI clicks to page 4 of search results.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/\">All SEOs Want For Christmas \u2013 6 More Things From Google</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-25T13:00:00+00:00",
+      "fetched": "2026-12-26T00:43:53.768684+00:00"
+    },
+    {
+      "id": "d8dda5f4-23cf-4a5d-8478-3a9a8225ce25",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "How To Check ChatGPT Search Without Memory, Per OpenAI\u2019s Help Page via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+      "summary": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs.\n\nThe post <a href=\"https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/\">How To Check ChatGPT Search Without Memory, Per OpenAI&#8217;s Help Page</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-25T02:25:03+00:00",
+      "fetched": "2026-12-26T00:43:53.768709+00:00"
+    },
+    {
       "id": "3856f69c-177b-4bb4-8075-baefe1960f37",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -197,29 +219,7 @@
       "summary": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/\">Google Visibility In December: Reddit Down, Yelp And YouTube Up</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-22T22:30:00+00:00",
       "fetched": "2026-12-23T00:52:11.015604+00:00"
-    },
-    {
-      "id": "a89b437d-45d6-48c2-8a78-6d68fe289de2",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
-      "summary": "Google runs a Search Console MCP server that lets AI assistants query performance data. It isn't on Google's list of supported MCP servers.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/\">Google Server Lets AI Assistants Query Search Console Data</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-22T21:09:52+00:00",
-      "fetched": "2026-12-23T00:52:11.015620+00:00"
-    },
-    {
-      "id": "1a8fe99e-e998-493d-b187-6de44296b9d4",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Your AI Prompt Isn\u2019t The Search Query via @sejournal, @chrisgreenseo",
-      "link": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
-      "summary": "How much does ChatGPT memory change what gets recommended? Chris Green tested one prompt across four accounts with different histories. Here's what shifted.\n\nThe post <a href=\"https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/\">Your AI Prompt Isn\u2019t The Search Query</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-22T20:00:30+00:00",
-      "fetched": "2026-12-23T00:52:11.015632+00:00"
     }
   ],
-  "last_updated": "2026-12-25T00:57:16.099949+00:00"
+  "last_updated": "2026-12-26T00:43:54.562232+00:00"
 }
