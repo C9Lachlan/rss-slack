@@ -1,6 +1,50 @@
 {
   "articles": [
     {
+      "id": "fa294cbd-2e01-4cc4-b1af-479ce00e639b",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+      "summary": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/\">Google Confirms Gemini Code Theft And Anti-Distillation Sampling</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-29T21:25:48+00:00",
+      "fetched": "2026-12-30T01:43:34.883257+00:00"
+    },
+    {
+      "id": "099b99fc-b9bd-417f-ae07-04ad7d147ea3",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "The Top 10 Social Media Sites & Platforms via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
+      "summary": "Compare the biggest social media networks by user reach, monetization power, and opportunities for brand growth.\n\nThe post <a href=\"https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/\">The Top 10 Social Media Sites &#038; Platforms</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-29T18:00:03+00:00",
+      "fetched": "2026-12-30T01:43:34.883277+00:00"
+    },
+    {
+      "id": "e3b1f368-4379-4955-b249-51f90b999e64",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "AI Visibility Is The New Vanity Metric \u2013 How To Prove Revenue Instead via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+      "summary": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale?\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/\">AI Visibility Is The New Vanity Metric \u2013 How To Prove Revenue Instead</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-29T13:00:15+00:00",
+      "fetched": "2026-12-30T01:43:34.883304+00:00"
+    },
+    {
+      "id": "43be60d8-d2d9-4d84-9ae2-293bcea157ad",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
+      "summary": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. \n\nThe post <a href=\"https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/\">WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-29T11:30:16+00:00",
+      "fetched": "2026-12-30T01:43:34.883321+00:00"
+    },
+    {
       "id": "e1abfd96-3107-4a09-bf7b-b1246bcc3e46",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -175,51 +219,7 @@
       "summary": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations.\n\nThe post <a href=\"https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/\">Holiday Gift Orders Skew Google Ads Data \u2013 5 Settings To Fix Before January</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-23T20:00:43+00:00",
       "fetched": "2026-12-24T01:00:00.176960+00:00"
-    },
-    {
-      "id": "7235374f-e037-408a-afe5-7bd04ffeb09f",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Marketing Problem Or Product Problem \u2013 We Paused Ads In 12 States To Find Out",
-      "link": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
-      "summary": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect.\n\nThe post <a href=\"https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/\">Marketing Problem Or Product Problem \u2013 We Paused Ads In 12 States To Find Out</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-23T18:00:42+00:00",
-      "fetched": "2026-12-24T01:00:00.176983+00:00"
-    },
-    {
-      "id": "b2e25056-8afc-4e05-9904-93ac10937c7e",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
-      "summary": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you.\n\nThe post <a href=\"https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/\">Dynamic Callouts Can Now Run As Google Ads Headlines</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-23T16:30:00+00:00",
-      "fetched": "2026-12-24T01:00:00.177001+00:00"
-    },
-    {
-      "id": "fbdbe8ab-b52c-4e21-a950-912f5157ce65",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
-      "summary": "Your locations can rank first in local search and still get skipped by AI assistants. Track these four KPIs to find out which ones.\n\nThe post <a href=\"https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/\">2027 Local Search: The New KPIs Replacing Rank Tracking</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-23T15:04:45+00:00",
-      "fetched": "2026-12-24T01:00:00.177017+00:00"
-    },
-    {
-      "id": "74b18d88-1788-4f64-af9b-014028f3df7b",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt",
-      "link": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
-      "summary": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit.\n\nThe post <a href=\"https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/\">Stop Chasing Prompt Volume And Start Understanding Customer Problems</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-23T15:00:39+00:00",
-      "fetched": "2026-12-24T01:00:00.177033+00:00"
     }
   ],
-  "last_updated": "2026-12-29T03:18:18.346642+00:00"
+  "last_updated": "2026-12-30T01:43:35.442851+00:00"
 }
