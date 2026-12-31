@@ -1,6 +1,61 @@
 {
   "articles": [
     {
+      "id": "3763f25a-600e-486c-a758-579747280eac",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+      "summary": "Google's response to an SEO question offers insights into what it takes to compete for competitive keyword phrases.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/\">Google Explains Two Factors That Can Help Boost SEO</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-30T21:09:25+00:00",
+      "fetched": "2026-12-31T01:25:43.519687+00:00"
+    },
+    {
+      "id": "c8fb5237-8922-4791-bc26-35e22870c574",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Google Ads Expands Account Pauses For Missing Certification via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+      "summary": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/\">Google Ads Expands Account Pauses For Missing Certification</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-30T18:36:23+00:00",
+      "fetched": "2026-12-31T01:25:43.519706+00:00"
+    },
+    {
+      "id": "97ec7620-d9a7-48f3-af4d-5a1c2de134c4",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
+      "link": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
+      "summary": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy.\n\nThe post <a href=\"https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/\">Catch Google Ads Automation Drift Before It Wastes Your Budget</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-30T18:00:04+00:00",
+      "fetched": "2026-12-31T01:25:43.519719+00:00"
+    },
+    {
+      "id": "5115a277-d91f-4671-9ca2-28941faf08f4",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "WordPress Vs. Squarespace: 7 Key Differences Compared via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/",
+      "summary": "A head-to-head comparison of WordPress and Squarespace shows clear benefits of one over the other, helping you identify which platform best suits your needs.\n\nThe post <a href=\"https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/\">WordPress Vs. Squarespace: 7 Key Differences Compared</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-30T15:00:19+00:00",
+      "fetched": "2026-12-31T01:25:43.519734+00:00"
+    },
+    {
+      "id": "9dda78c4-eefd-41ad-868b-1702dc88e610",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence via @sejournal, @gregjarboe",
+      "link": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
+      "summary": "Eight major 2027 forecasts, tested against the evidence. Here are the 10 digital marketing trends worth funding, and how last year's predictions actually held up.\n\nThe post <a href=\"https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/\">Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-30T13:00:13+00:00",
+      "fetched": "2026-12-31T01:25:43.519744+00:00"
+    },
+    {
       "id": "fa294cbd-2e01-4cc4-b1af-479ce00e639b",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -164,62 +219,7 @@
       "summary": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you.\n\nThe post <a href=\"https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/\">An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-24T15:00:25+00:00",
       "fetched": "2026-12-25T00:57:15.208473+00:00"
-    },
-    {
-      "id": "e1ef6246-0dd7-48f4-8233-e2e57bd76253",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "AI Visibility Without Sentiment Is Missing The Critical Metric \u2013 Findings From 46,621 Datapoints",
-      "link": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
-      "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates.\n\nThe post <a href=\"https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/\">AI Visibility Without Sentiment Is Missing The Critical Metric \u2013 Findings From 46,621 Datapoints</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-24T13:00:44+00:00",
-      "fetched": "2026-12-25T00:57:15.208484+00:00"
-    },
-    {
-      "id": "b0ce9e26-8586-4042-897a-711bdb20a6ad",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
-      "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes.\n\nThe post <a href=\"https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/\">Gemini App Can Change Google Ads Daily Budgets, Google Says</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-24T01:08:15+00:00",
-      "fetched": "2026-12-25T00:57:15.208493+00:00"
-    },
-    {
-      "id": "1aa6f3f8-9e83-4d8c-b662-eee7034193b1",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
-      "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice.\n\nThe post <a href=\"https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/\">Major Brand Accused Of Prompt Injection Over Its AI Agent File</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-23T23:22:03+00:00",
-      "fetched": "2026-12-24T01:00:00.176916+00:00"
-    },
-    {
-      "id": "c9307775-5402-4527-8e64-8d73fc817702",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
-      "summary": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect.\n\nThe post <a href=\"https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/\">Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-23T21:34:31+00:00",
-      "fetched": "2026-12-24T01:00:00.176940+00:00"
-    },
-    {
-      "id": "697e5383-cd7b-483d-a20c-45ea01c3dc1e",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Holiday Gift Orders Skew Google Ads Data \u2013 5 Settings To Fix Before January via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
-      "summary": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations.\n\nThe post <a href=\"https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/\">Holiday Gift Orders Skew Google Ads Data \u2013 5 Settings To Fix Before January</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-23T20:00:43+00:00",
-      "fetched": "2026-12-24T01:00:00.176960+00:00"
     }
   ],
-  "last_updated": "2026-12-30T01:43:35.442851+00:00"
+  "last_updated": "2026-12-31T01:25:44.463757+00:00"
 }
