@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "id": "15e10320-b4b5-460a-8ee8-f9a6d8677839",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
+      "summary": "Google Ads changed how live campaigns bid, spend, and match in 2026. Revisit the updates that matter most, and new controls to review before 2027.\n\nThe post <a href=\"https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/\">Top Google Ads Updates Of 2026 You Need To Revisit For 2027</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-31T15:00:01+00:00",
+      "fetched": "2027-01-01T01:43:59.487807+00:00"
+    },
+    {
+      "id": "47aeb7e1-b25f-45be-a5b5-9e3bd0f13c3c",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "21 SEO Articles From 2026 Worth Reading Again \u2013 My Picks As Managing Editor via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/",
+      "summary": "Shelley Walsh explains why she picked these 21 articles from 2026 and what you can take from each one into 2027.\n\nThe post <a href=\"https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/\">21 SEO Articles From 2026 Worth Reading Again \u2013 My Picks As Managing Editor</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2026-12-31T13:00:57+00:00",
+      "fetched": "2027-01-01T01:43:59.487835+00:00"
+    },
+    {
       "id": "3763f25a-600e-486c-a758-579747280eac",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -175,51 +197,7 @@
       "summary": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs.\n\nThe post <a href=\"https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/\">How To Check ChatGPT Search Without Memory, Per OpenAI&#8217;s Help Page</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-25T02:25:03+00:00",
       "fetched": "2026-12-26T00:43:53.768709+00:00"
-    },
-    {
-      "id": "3856f69c-177b-4bb4-8075-baefe1960f37",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Mueller\u2019s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
-      "summary": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them.\n\nThe post <a href=\"https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/\">Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-25T00:52:47+00:00",
-      "fetched": "2026-12-25T00:57:15.208434+00:00"
-    },
-    {
-      "id": "0c3ce614-4b01-4b04-80ba-15874b52d2c1",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
-      "summary": "Google researchers use tuples to examine how a website's relationships can affect the trustworthiness of AI search answers.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/\">Google Research Uses Tuples To Evaluate Sources In AI Answers</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-24T20:21:41+00:00",
-      "fetched": "2026-12-25T00:57:15.208449+00:00"
-    },
-    {
-      "id": "18f4c175-5ac8-4f1f-b0bd-c2f0f3939901",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "Track Santa On Christmas Eve 2026 (Via NORAD & Google) via @sejournal, @theshelleywalsh",
-      "link": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
-      "summary": "Santa is on his way, and you can watch him travel across the globe on a live map.\n\nThe post <a href=\"https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/\">Track Santa On Christmas Eve 2026 (Via NORAD &#038; Google)</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-24T18:00:50+00:00",
-      "fetched": "2026-12-25T00:57:15.208460+00:00"
-    },
-    {
-      "id": "b73d9c3a-708c-4f24-9a0b-b831f4e6e168",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
-      "link": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
-      "summary": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you.\n\nThe post <a href=\"https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/\">An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-24T15:00:25+00:00",
-      "fetched": "2026-12-25T00:57:15.208473+00:00"
     }
   ],
-  "last_updated": "2026-12-31T01:25:44.463757+00:00"
+  "last_updated": "2027-01-01T01:44:00.601330+00:00"
 }
