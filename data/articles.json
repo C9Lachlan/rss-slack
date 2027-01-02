@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "id": "49907652-3cce-432f-972f-a9bf08832cc0",
+      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "feed_name": "Search Engine Journal",
+      "feed_url": "https://www.searchenginejournal.com",
+      "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026 via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
+      "summary": "From AI citations for instruction manuals to a steakhouse in a rank tracker, here are our five SEO highlights and five lowlights of 2026.\n\nThe post <a href=\"https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/\">5 SEO Highlights &#038; 5 Lowlights To Remember From 2026</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
+      "published": "2027-01-01T13:00:24+00:00",
+      "fetched": "2027-01-02T01:45:15.639533+00:00"
+    },
+    {
       "id": "15e10320-b4b5-460a-8ee8-f9a6d8677839",
       "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "feed_name": "Search Engine Journal",
@@ -175,29 +186,7 @@
       "summary": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts.\n\nThe post <a href=\"https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/\">Anthropic Faces Backlash After Confirming Claude Desktop Spying</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
       "published": "2026-12-28T09:59:49+00:00",
       "fetched": "2026-12-29T03:18:17.443677+00:00"
-    },
-    {
-      "id": "d8d4e740-f1d2-4bdc-b858-0c9ec32676df",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "All SEOs Want For Christmas \u2013 6 More Things From Google via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
-      "summary": "Our Thanksgiving wish came true within a week. So here's our Christmas list, from gift tags on AI clicks to page 4 of search results.\n\nThe post <a href=\"https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/\">All SEOs Want For Christmas \u2013 6 More Things From Google</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-25T13:00:00+00:00",
-      "fetched": "2026-12-26T00:43:53.768684+00:00"
-    },
-    {
-      "id": "d8dda5f4-23cf-4a5d-8478-3a9a8225ce25",
-      "feed_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "feed_name": "Search Engine Journal",
-      "feed_url": "https://www.searchenginejournal.com",
-      "title": "How To Check ChatGPT Search Without Memory, Per OpenAI\u2019s Help Page via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
-      "summary": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs.\n\nThe post <a href=\"https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/\">How To Check ChatGPT Search Without Memory, Per OpenAI&#8217;s Help Page</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.\n",
-      "published": "2026-12-25T02:25:03+00:00",
-      "fetched": "2026-12-26T00:43:53.768709+00:00"
     }
   ],
-  "last_updated": "2027-01-01T01:44:00.601330+00:00"
+  "last_updated": "2027-01-02T01:45:16.459454+00:00"
 }
